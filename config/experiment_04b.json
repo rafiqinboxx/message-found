@@ -1,0 +1,29 @@
+{
+  "experiment_id": "experiment-04b-qualification-refinement-terra",
+  "source_probe_comments": "outputs/experiment_04/probe_comments.csv",
+  "source_ai_human_comparison": "outputs/experiment_04/ai_human_comparison.csv",
+  "source_qualification_qc": "Qualification QC.csv",
+  "output_directory": "outputs/experiment_04b",
+  "classifier": {
+    "model": "gpt-5.6-terra",
+    "reasoning_effort": "none",
+    "text_verbosity": "low",
+    "batch_size": 25,
+    "maximum_retries": 3,
+    "request_timeout_seconds": 90,
+    "maximum_output_tokens": 5000,
+    "spend_limit_usd": 1.5,
+    "pricing_per_million_tokens_usd": {
+      "input": 2.0,
+      "cached_input": 0.2,
+      "output": 12.0
+    },
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+    "structured_output_source": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  },
+  "anchor_video_title": "Weight loss and obesity discussion",
+  "substantial_change": {
+    "minimum_absolute_useful_count_delta": 3,
+    "minimum_absolute_useful_rate_delta": 0.15
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "benchmark_id": "fixture_four_provider_benchmark",
+  "topic": "Fixture household appliance ownership",
+  "market": "Fixture Market",
+  "depth": 19,
+  "production_config_path": "config/production_funnel_test.json",
+  "benchmark_output_dir": "review_artifacts/four_provider_benchmark_harness_v2_mock",
+  "cost_purpose": "TEST",
+  "poll_interval_seconds": 0.01,
+  "blind_seed": "fixture-deterministic-seed",
+  "arms": [
+    {
+      "arm_id": "openai_fixture",
+      "enabled": true,
+      "provider_id": "openai",
+      "model_id": "gpt-5.6-terra",
+      "max_model_spend_usd": 1.0,
+      "request_timeout_seconds": 1.0,
+      "stall_timeout_seconds": 2.0,
+      "operating_profile": {"profile_id": "fixture_openai", "parameters": {"reasoning_effort": "fixture_none"}},
+      "pricing_per_million_tokens_usd": {"input": 1.0, "output": 1.0},
+      "pricing_basis": "local fixture values only",
+      "fixture_profile": "openai_success"
+    },
+    {
+      "arm_id": "gemini_fixture",
+      "enabled": true,
+      "provider_id": "google_gemini",
+      "model_id": "gemini-3.6-flash",
+      "max_model_spend_usd": 1.0,
+      "request_timeout_seconds": 1.0,
+      "stall_timeout_seconds": 2.0,
+      "operating_profile": {"profile_id": "fixture_gemini", "parameters": {"thinking_config": {"fixture": "explicit"}}},
+      "pricing_per_million_tokens_usd": {"input": 1.0, "output": 1.0},
+      "pricing_basis": "local fixture values only",
+      "fixture_profile": "gemini_success"
+    },
+    {
+      "arm_id": "anthropic_fixture",
+      "enabled": true,
+      "provider_id": "anthropic",
+      "model_id": "claude-sonnet-5",
+      "max_model_spend_usd": 1.0,
+      "request_timeout_seconds": 1.0,
+      "stall_timeout_seconds": 2.0,
+      "operating_profile": {"profile_id": "fixture_anthropic", "parameters": {"thinking": {"type": "adaptive"}, "effort": "fixture_medium"}},
+      "pricing_per_million_tokens_usd": {"input": 1.0, "output": 1.0},
+      "pricing_basis": "local fixture values only",
+      "fixture_profile": "anthropic_success"
+    },
+    {
+      "arm_id": "xai_fixture",
+      "enabled": true,
+      "provider_id": "xai",
+      "model_id": "grok-4.6",
+      "max_model_spend_usd": 1.0,
+      "request_timeout_seconds": 1.0,
+      "stall_timeout_seconds": 2.0,
+      "operating_profile": {"profile_id": "fixture_xai", "parameters": {"reasoning_effort": "fixture_explicit"}},
+      "pricing_per_million_tokens_usd": {"input": 1.0, "output": 1.0},
+      "pricing_basis": "local fixture values only",
+      "fixture_profile": "xai_success"
+    }
+  ]
+}

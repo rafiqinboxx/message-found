@@ -1,0 +1,106 @@
+{
+  "benchmark_id": "first_home_buying_india_b02",
+  "topic": "First-time home buying",
+  "market": "India",
+  "depth": 1000,
+  "production_config_path": "config/production_funnel_test.json",
+  "benchmark_output_dir": "outputs/first_home_buying_india_b02",
+  "cost_purpose": "TEST",
+  "poll_interval_seconds": 1.0,
+  "blind_seed": "FHB-India-B02-7319",
+  "arms": [
+    {
+      "arm_id": "openai_terra",
+      "enabled": true,
+      "provider_id": "openai",
+      "model_id": "gpt-5.6-terra",
+      "max_model_spend_usd": 4.0,
+      "request_timeout_seconds": 180.0,
+      "stall_timeout_seconds": 600.0,
+      "operating_profile": {
+        "profile_id": "openai_medium",
+        "parameters": {
+          "reasoning_effort": "medium",
+          "text_verbosity": "low"
+        }
+      },
+      "pricing_per_million_tokens_usd": {
+        "input": 2.0,
+        "cached_input": 0.2,
+        "output": 12.0
+      },
+      "pricing_basis": "OpenAI official gpt-5.6-terra model page; standard API prices checked 2026-08-20",
+      "fixture_profile": "openai_success"
+    },
+    {
+      "arm_id": "gemini_flash",
+      "enabled": true,
+      "provider_id": "google_gemini",
+      "model_id": "gemini-3.6-flash",
+      "max_model_spend_usd": 6.0,
+      "request_timeout_seconds": 180.0,
+      "stall_timeout_seconds": 600.0,
+      "operating_profile": {
+        "profile_id": "gemini_medium",
+        "parameters": {
+          "thinking_config": {
+            "thinkingLevel": "medium"
+          }
+        }
+      },
+      "pricing_per_million_tokens_usd": {
+        "input": 0.75,
+        "cached_input": 0.075,
+        "output": 3.75
+      },
+      "pricing_basis": "Google official Gemini Developer API pricing for gemini-3.6-flash introductory paid tier through 2026-12-31; checked 2026-08-20",
+      "fixture_profile": "gemini_success"
+    },
+    {
+      "arm_id": "anthropic_sonnet",
+      "enabled": true,
+      "provider_id": "anthropic",
+      "model_id": "claude-sonnet-5",
+      "max_model_spend_usd": 4.0,
+      "request_timeout_seconds": 180.0,
+      "stall_timeout_seconds": 600.0,
+      "operating_profile": {
+        "profile_id": "anthropic_medium",
+        "parameters": {
+          "thinking": {
+            "type": "adaptive"
+          },
+          "effort": "medium"
+        }
+      },
+      "pricing_per_million_tokens_usd": {
+        "input": 2.0,
+        "output": 10.0
+      },
+      "pricing_basis": "Anthropic official Claude Sonnet 5 introductory API prices through 2026-08-31; checked 2026-08-20",
+      "fixture_profile": "anthropic_success"
+    },
+    {
+      "arm_id": "xai_grok",
+      "enabled": true,
+      "provider_id": "xai",
+      "model_id": "grok-4.6",
+      "max_model_spend_usd": 3.0,
+      "request_timeout_seconds": 180.0,
+      "stall_timeout_seconds": 600.0,
+      "operating_profile": {
+        "profile_id": "xai_medium",
+        "parameters": {
+          "reasoning_effort": "medium",
+          "text_verbosity": "low"
+        }
+      },
+      "pricing_per_million_tokens_usd": {
+        "input": 2.0,
+        "output": 6.0
+      },
+      "pricing_basis": "SpaceXAI official Grok 4.6 launch API pricing; checked 2026-08-20",
+      "fixture_profile": "xai_success"
+    }
+  ]
+}

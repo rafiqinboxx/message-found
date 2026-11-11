@@ -1,0 +1,112 @@
+[
+  {
+    "company": "Harbor Finance",
+    "topic": "managing household debt",
+    "market": "India",
+    "project_id": "prj_372058b42b794a289af0",
+    "status": "COMPLETED_PARTIAL",
+    "requested_depth": 150,
+    "insights": 1,
+    "fake_count_attempts": 10,
+    "stage_payload_hashes": [
+      {
+        "stage": "live_shared_interpretation",
+        "sha256": "1dc8ddd05c7c36cbb801421cf3ad41381bde84cf04df6d0c1a0bdf327c6baa80"
+      },
+      {
+        "stage": "production_search_planning",
+        "sha256": "6a6906cef1cbd755ccdbbffdc1d37c25b3f9d0278977305ea2d05d959ff65fde"
+      },
+      {
+        "stage": "x_diagnostic_evidence_classification",
+        "sha256": "91e96878a77b87f4553a86aff1183c9ba9dc6b0a85a8afd9121de567593f0f9e"
+      },
+      {
+        "stage": "production_source_relevance",
+        "sha256": "02421e56838f54bcb5f60534a4f8cbaff43d72d263d04c6c5122a862ca2e99d1"
+      },
+      {
+        "stage": "production_comment_analysis",
+        "sha256": "f3193785cb300039356be85c1f6dc4d79b64f84da3b43b2c154fde5eb6b4e9dd"
+      },
+      {
+        "stage": "production_comment_analysis",
+        "sha256": "e7dfda05d70becac20b896ddb5dfdde99df04e7db709d0b7ac7f4c7d7ab85efb"
+      },
+      {
+        "stage": "live_findings",
+        "sha256": "f08aff2938bd306c96e47fb81bc804651987f157776c537448cbf6797f7bdb34"
+      },
+      {
+        "stage": "live_messaging_gap",
+        "sha256": "eb9be75d045d096a121b63529749611645c2fc0074d78e9b30583cf97ead5c6f"
+      },
+      {
+        "stage": "live_hooks",
+        "sha256": "3f7fc07cea1357324609b5a411f235522276fcf193704ab56ef59042e6580e2e"
+      },
+      {
+        "stage": "live_marketing_brief",
+        "sha256": "192c622e68882f30b1c7030836ea32af50e7b7528287c30b449328725606ea27"
+      }
+    ],
+    "source_requests": 21,
+    "downstream": "three saved successful outputs; exact resubmission reused",
+    "external_provider_calls": 0
+  },
+  {
+    "company": "North Learning",
+    "topic": "learning French after work",
+    "market": "Canada",
+    "project_id": "prj_29c36140fa714ffaaa80",
+    "status": "COMPLETED_PARTIAL",
+    "requested_depth": 150,
+    "insights": 1,
+    "fake_count_attempts": 10,
+    "stage_payload_hashes": [
+      {
+        "stage": "live_shared_interpretation",
+        "sha256": "79054d70b957e5fad43a5c673859cdfcf6a0fe66487390f8d541c49d2bfa856d"
+      },
+      {
+        "stage": "production_search_planning",
+        "sha256": "4110e5a42bd5e4712adaffd4fd6e96b1b4bf78f93b9af1d3e8ac69957d37ca57"
+      },
+      {
+        "stage": "x_diagnostic_evidence_classification",
+        "sha256": "fc76dab4a4716e0b1e78307dda3cc3729fa9bbceb09e8dd703d1653bcfe87b4b"
+      },
+      {
+        "stage": "production_source_relevance",
+        "sha256": "6772b686afbb0eb1bb573d35b24587aea56be554719cb398dddd8e222a4faa5a"
+      },
+      {
+        "stage": "production_comment_analysis",
+        "sha256": "7995688327801eb9fc60a79054b2fcbfaa6eb7dedbf4f856d0ddd241cc2697ee"
+      },
+      {
+        "stage": "production_comment_analysis",
+        "sha256": "20d16bfd22ed63b2ce97ee162188a8553945dc254ab2ef1ea62f35da59e0df58"
+      },
+      {
+        "stage": "live_findings",
+        "sha256": "d200606e7a92af47d686c2e52a076db0fc4262349eabcba79ada7c9bafe53ef0"
+      },
+      {
+        "stage": "live_messaging_gap",
+        "sha256": "7c6b800b29c037a93c9f462b3db8fdc21f645fe2161ab5ac411354ba5cc6dcd3"
+      },
+      {
+        "stage": "live_hooks",
+        "sha256": "377ef4f09893aaebe500ee60919f77280fe5d9b649ba1a5f3e6dc425179afa4b"
+      },
+      {
+        "stage": "live_marketing_brief",
+        "sha256": "3624fb00d12a50c74914d2a5f087847211c231ca9a8bde45a4de2f637864f802"
+      }
+    ],
+    "source_requests": 21,
+    "downstream": "three saved successful outputs; exact resubmission reused",
+    "external_provider_calls": 0
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "_note": "Fictional response covering an omitted but retrieved source.",
+  "response": {
+    "model": "gpt-5.6-sol",
+    "status": "completed",
+    "output": [
+      {
+        "type": "web_search_call",
+        "action": {
+          "sources": [
+            {
+              "url": "https://example-learning.example/"
+            },
+            {
+              "url": "https://en.example-learning.example/"
+            }
+          ]
+        }
+      },
+      {
+        "type": "message",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "{\"classifications\": [{\"item_id\": \"company\", \"status\": \"RESOLVED\", \"canonical_name\": \"Example Learning\", \"notice\": \"\", \"identity\": \"MATCHES_SUPPLIED_WEBSITE\", \"sources\": [{\"title\": \"Example Learning\", \"url\": \"https://example-learning.example/\"}], \"facts\": [{\"kind\": \"OFFERING\", \"statement\": \"The company offers practice exercises.\", \"basis\": \"SUPPORTED_FACT\", \"source_urls\": [\"https://example-learning.example/\"]}, {\"kind\": \"AUDIENCE\", \"statement\": \"The exercises are for adult learners.\", \"basis\": \"SUPPORTED_FACT\", \"source_urls\": [\"https://example-learning.example/\"]}, {\"kind\": \"POSITIONING\", \"statement\": \"The company presents its exercises as short and convenient.\", \"basis\": \"SUPPORTED_FACT\", \"source_urls\": [\"https://en.example-learning.example/\"]}]}]}"
+          }
+        ]
+      }
+    ]
+  },
+  "website_page": {
+    "status": "CHECKED",
+    "requested_url": "https://example-learning.example/",
+    "final_url": "https://example-learning.example/",
+    "items": [
+      {
+        "kind": "title",
+        "text": "Example Learning"
+      }
+    ]
+  }
+}

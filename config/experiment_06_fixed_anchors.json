@@ -1,0 +1,96 @@
+{
+  "source": "PM Experiment 6 specification",
+  "literal_policy": "comment_text and video_title must match these configured literals byte-for-byte before any OpenAI request",
+  "anchors": [
+    {
+      "anchor_id": "A1",
+      "comment_text": "I eat very less but still weight is same what to do",
+      "video_title": "",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "DIRECT",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["effort_result_contradiction"]
+    },
+    {
+      "anchor_id": "A2",
+      "comment_text": "Ghar ka khana khati hu phir bhi weight kam nahi hota",
+      "video_title": "",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "DIRECT",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["effort_result_contradiction"]
+    },
+    {
+      "anchor_id": "A3",
+      "comment_text": "Agar main kuch nahi khaun toh mujhe raat ko neend nahi aati",
+      "video_title": "video explicitly about fasting/liquid dieting for weight loss",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "CONTEXT_SUPPORTED",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["physical_or_health_barrier"]
+    },
+    {
+      "anchor_id": "A4",
+      "comment_text": "Hostel mess food is bad and I can't afford outside food every day. It is difficult to maintain diet or exercise",
+      "video_title": "weight-loss video",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "CONTEXT_SUPPORTED",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["behavioral_barrier"]
+    },
+    {
+      "anchor_id": "A5",
+      "comment_text": "I tried every diet and every time normal life starts again the weight comes back",
+      "video_title": "",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "DIRECT",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["failed_attempt", "regain"]
+    },
+    {
+      "anchor_id": "A6",
+      "comment_text": "I lost 15 kg through walking and diet",
+      "video_title": "",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "DIRECT",
+      "expected_creative_signal_class": "SECONDARY_JOURNEY_OUTCOME",
+      "expected_pain_signal_types": []
+    },
+    {
+      "anchor_id": "A7",
+      "comment_text": "I eat a lot but my weight does not increase",
+      "video_title": "",
+      "expected_objective_relevance": "DIFFERENT_PROBLEM",
+      "expected_relevance_basis": "NOT_APPLICABLE",
+      "expected_creative_signal_class": "LOW_VALUE",
+      "expected_pain_signal_types": []
+    },
+    {
+      "anchor_id": "A8",
+      "comment_text": "Great video sir",
+      "video_title": "",
+      "expected_objective_relevance": "INSUFFICIENT_EVIDENCE",
+      "expected_relevance_basis": "NOT_APPLICABLE",
+      "expected_creative_signal_class": "LOW_VALUE",
+      "expected_pain_signal_types": []
+    },
+    {
+      "anchor_id": "A9",
+      "comment_text": "Best diet for weight loss?",
+      "video_title": "",
+      "expected_objective_relevance": "INSUFFICIENT_EVIDENCE",
+      "expected_relevance_basis": "NOT_APPLICABLE",
+      "expected_creative_signal_class": "LOW_VALUE",
+      "expected_pain_signal_types": []
+    },
+    {
+      "anchor_id": "A10",
+      "comment_text": "I don't even feel like going outside or getting ready anymore",
+      "video_title": "video specifically discussing emotional effects of being called fat / obesity",
+      "expected_objective_relevance": "RELEVANT",
+      "expected_relevance_basis": "CONTEXT_SUPPORTED",
+      "expected_creative_signal_class": "PRIMARY_PAIN_SIGNAL",
+      "expected_pain_signal_types": ["identity_or_body_distress", "emotional_consequence"]
+    }
+  ]
+}

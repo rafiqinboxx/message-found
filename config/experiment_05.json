@@ -1,0 +1,22 @@
+{
+  "experiment_id": "experiment-05-creative-signal-qualification",
+  "source_probe_comments": "outputs/experiment_04b/probe_comments_v2.csv",
+  "output_directory": "outputs/experiment_05",
+  "classifier": {
+    "model": "gpt-5.6-terra",
+    "reasoning_effort": "none",
+    "text_verbosity": "low",
+    "batch_size": 25,
+    "maximum_retries": 3,
+    "request_timeout_seconds": 90,
+    "maximum_output_tokens": 5000,
+    "spend_limit_usd": 1.5,
+    "pricing_per_million_tokens_usd": {
+      "input": 2.0,
+      "cached_input": 0.2,
+      "output": 12.0
+    },
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+    "structured_output_source": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  }
+}

@@ -1,0 +1,63 @@
+THEME 1: Fictional budgeting theme 1
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000004 AI-00000000000000000005 AI-00000000000000000006
+Independent Source Breadth: Fictional
+THEME 2: Fictional budgeting theme 2
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000008 AI-00000000000000000009 AI-0000000000000000000A
+Independent Source Breadth: Fictional
+THEME 3: Fictional budgeting theme 3
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-0000000000000000000C AI-0000000000000000000D AI-0000000000000000000E
+Independent Source Breadth: Fictional
+THEME 4: Fictional budgeting theme 4
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000010 AI-00000000000000000011 AI-00000000000000000012
+Independent Source Breadth: Fictional
+THEME 5: Fictional budgeting theme 5
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000014 AI-00000000000000000015 AI-00000000000000000016
+Independent Source Breadth: Fictional
+THEME 6: Fictional budgeting theme 6
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000018 AI-00000000000000000019 AI-0000000000000000001A
+Independent Source Breadth: Fictional
+THEME 7: Fictional budgeting theme 7
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-0000000000000000001C AI-0000000000000000001D AI-0000000000000000001E
+Independent Source Breadth: Fictional
+THEME 8: Fictional budgeting theme 8
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000020 AI-00000000000000000021 AI-00000000000000000022
+Independent Source Breadth: Fictional
+THEME 9: Fictional budgeting theme 9
+Setting aside money for household expenses.
+Underlying Structural Tension: Income arrives after some bills.
+Core Human Emotional
+Tension: Worry about paying on time.
+Supporting Evidence IDs: AI-00000000000000000024 AI-00000000000000000025 AI-00000000000000000026
+Independent Source Breadth: Fictional

@@ -1,0 +1,83 @@
+{
+  "profiles": {
+    "openai_success": {
+      "provider_id": "openai",
+      "model_id": "gpt-5.6-terra",
+      "model_latency_seconds": 0.008,
+      "youtube_latency_seconds": 0.002,
+      "cost_per_call_usd": 0.002
+    },
+    "gemini_success": {
+      "provider_id": "google_gemini",
+      "model_id": "gemini-3.6-flash",
+      "model_latency_seconds": 0.014,
+      "youtube_latency_seconds": 0.002,
+      "cost_per_call_usd": 0.003,
+      "analysis_overrides": {
+        "p4": {"relevance": "SECONDARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Fixture alternate classification."}
+      }
+    },
+    "anthropic_success": {
+      "provider_id": "anthropic",
+      "model_id": "claude-sonnet-5",
+      "model_latency_seconds": 0.022,
+      "youtube_latency_seconds": 0.002,
+      "cost_per_call_usd": 0.004,
+      "analysis_overrides": {
+        "s1": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Fixture alternate classification."}
+      }
+    },
+    "xai_success": {
+      "provider_id": "xai",
+      "model_id": "grok-4.6",
+      "model_latency_seconds": 0.004,
+      "youtube_latency_seconds": 0.002,
+      "cost_per_call_usd": 0.0025,
+      "analysis_overrides": {
+        "p6": {"relevance": "SECONDARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Fixture alternate classification."}
+      }
+    },
+    "gemini_failure": {
+      "provider_id": "google_gemini",
+      "model_id": "gemini-3.6-flash",
+      "model_latency_seconds": 0.005,
+      "youtube_latency_seconds": 0.001,
+      "cost_per_call_usd": 0.002,
+      "fail_stage": "comment_analysis",
+      "fail_after_stage_calls": 1
+    },
+    "anthropic_stall": {
+      "provider_id": "anthropic",
+      "model_id": "claude-sonnet-5",
+      "model_latency_seconds": 0.001,
+      "youtube_latency_seconds": 0.001,
+      "cost_per_call_usd": 0.002,
+      "stall_stage": "comment_analysis",
+      "stall_seconds": 2.0
+    },
+    "xai_retry": {
+      "provider_id": "xai",
+      "model_id": "grok-4.6",
+      "model_latency_seconds": 0.004,
+      "youtube_latency_seconds": 0.001,
+      "cost_per_call_usd": 0.002,
+      "retries_by_stage": {"comment_analysis": 2},
+      "retry_backoff_seconds_by_stage": {"comment_analysis": 0.03}
+    },
+    "openai_cost_limit": {
+      "provider_id": "openai",
+      "model_id": "gpt-5.6-terra",
+      "model_latency_seconds": 0.002,
+      "youtube_latency_seconds": 0.001,
+      "cost_per_call_usd": 0.1
+    },
+    "openai_identity_mismatch": {
+      "provider_id": "openai",
+      "reported_provider_id": "google_gemini",
+      "model_id": "gpt-5.6-terra",
+      "model_latency_seconds": 0.001,
+      "youtube_latency_seconds": 0.001,
+      "cost_per_call_usd": 0.001
+    }
+  }
+}

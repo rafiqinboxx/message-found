@@ -1,0 +1,51 @@
+{
+  "experiment_id": "experiment-03-comment-corpus-validation",
+  "source_candidates": "outputs/experiment_02b/filtered_ranked_candidates.csv",
+  "expected_source_candidate_count": 704,
+  "output_directory": "outputs/experiment_03",
+  "selection": {
+    "video_count": 24,
+    "preferred_minimum_comment_count": 100,
+    "maximum_videos_per_channel": 2,
+    "slots": [
+      {"slot_id": "condition-pcos-1", "stratum": "condition_specific", "subtopic": "pcos"},
+      {"slot_id": "condition-thyroid-1", "stratum": "condition_specific", "subtopic": "thyroid"},
+      {"slot_id": "condition-postpartum-1", "stratum": "condition_specific", "subtopic": "postpartum"},
+      {"slot_id": "condition-midlife-1", "stratum": "condition_specific", "subtopic": "midlife"},
+      {"slot_id": "condition-pcos-2", "stratum": "condition_specific", "subtopic": "pcos"},
+      {"slot_id": "condition-thyroid-or-midlife", "stratum": "condition_specific", "subtopic": "thyroid_or_midlife"},
+      {"slot_id": "struggle-general", "stratum": "struggle_failure_regain", "subtopic": "general_difficulty"},
+      {"slot_id": "struggle-failed", "stratum": "struggle_failure_regain", "subtopic": "failed_diet"},
+      {"slot_id": "struggle-regain", "stratum": "struggle_failure_regain", "subtopic": "regain"},
+      {"slot_id": "struggle-plateau", "stratum": "struggle_failure_regain", "subtopic": "plateau"},
+      {"slot_id": "struggle-exercise", "stratum": "struggle_failure_regain", "subtopic": "exercise_without_loss"},
+      {"slot_id": "struggle-emotional", "stratum": "struggle_failure_regain", "subtopic": "cravings_or_emotional"},
+      {"slot_id": "personal-1", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "personal-2", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "personal-3", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "personal-4", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "personal-5", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "personal-6", "stratum": "personal_journey_transformation", "subtopic": "personal"},
+      {"slot_id": "conversation-1", "stratum": "podcast_interview_conversation", "subtopic": "conversation"},
+      {"slot_id": "conversation-2", "stratum": "podcast_interview_conversation", "subtopic": "conversation"},
+      {"slot_id": "conversation-3", "stratum": "podcast_interview_conversation", "subtopic": "conversation"},
+      {"slot_id": "conversation-4", "stratum": "podcast_interview_conversation", "subtopic": "conversation"},
+      {"slot_id": "conversation-5", "stratum": "podcast_interview_conversation", "subtopic": "conversation"},
+      {"slot_id": "conversation-6", "stratum": "podcast_interview_conversation", "subtopic": "conversation"}
+    ]
+  },
+  "comments": {
+    "api_order": "relevance",
+    "text_format": "plainText",
+    "page_size": 100,
+    "maximum_per_video": 200,
+    "target_minimum_total": 2000,
+    "target_maximum_total": 5000,
+    "request_timeout_seconds": 30,
+    "maximum_retries": 3
+  },
+  "review": {
+    "sample_size": 500,
+    "random_seed": 20260816
+  }
+}

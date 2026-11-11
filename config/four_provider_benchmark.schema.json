@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Audience Intelligence four-provider benchmark configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "benchmark_id", "topic", "market", "depth", "production_config_path",
+    "benchmark_output_dir", "cost_purpose", "poll_interval_seconds", "blind_seed", "arms"
+  ],
+  "properties": {
+    "benchmark_id": {"type": "string", "minLength": 1},
+    "topic": {"type": "string", "minLength": 1},
+    "market": {"type": "string", "minLength": 1},
+    "depth": {"type": "integer", "minimum": 1},
+    "production_config_path": {"type": "string", "minLength": 1},
+    "benchmark_output_dir": {"type": "string", "minLength": 1},
+    "cost_purpose": {"const": "TEST"},
+    "poll_interval_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "blind_seed": {"type": "string", "minLength": 1},
+    "arms": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "arm_id", "enabled", "provider_id", "model_id", "max_model_spend_usd",
+          "request_timeout_seconds", "stall_timeout_seconds", "operating_profile",
+          "pricing_per_million_tokens_usd", "pricing_basis", "fixture_profile"
+        ],
+        "properties": {
+          "arm_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$"},
+          "enabled": {"type": "boolean"},
+          "provider_id": {"enum": ["openai", "google_gemini", "anthropic", "xai"]},
+          "model_id": {"type": "string", "minLength": 1},
+          "max_model_spend_usd": {"type": ["number", "null"], "exclusiveMinimum": 0},
+          "request_timeout_seconds": {"type": ["number", "null"], "exclusiveMinimum": 0},
+          "stall_timeout_seconds": {"type": ["number", "null"], "exclusiveMinimum": 0},
+          "operating_profile": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["profile_id", "parameters"],
+            "properties": {
+              "profile_id": {"type": "string", "minLength": 1},
+              "parameters": {"type": "object", "minProperties": 1}
+            }
+          },
+          "pricing_per_million_tokens_usd": {
+            "type": ["object", "null"],
+            "additionalProperties": {"type": "number", "minimum": 0}
+          },
+          "pricing_basis": {"type": ["string", "null"]},
+          "fixture_profile": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

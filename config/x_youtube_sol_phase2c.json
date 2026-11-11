@@ -1,0 +1,164 @@
+{
+  "mode": "LIVE_VALIDATION",
+  "authorization": "DISABLED",
+  "live_execution_enabled": false,
+  "provider": "openai",
+  "model": "gpt-5.6-sol",
+  "profile": {
+    "profile_id": "sol_release_medium",
+    "parameters": {
+      "reasoning_effort": "medium",
+      "text_verbosity": "low"
+    }
+  },
+  "store": false,
+  "maximum_retries": 0,
+  "maximum_topups": 0,
+  "cost_purpose": "PHASE2C_LIVE",
+  "fallback": false,
+  "allocation": {
+    "YOUTUBE": 100,
+    "X": 50
+  },
+  "pricing": {
+    "basis": "VERIFIED_REAL_2026_09_07",
+    "input_microusd_per_token": 4,
+    "cached_input_microusd_per_token": 0.4,
+    "cache_write_microusd_per_token": 5,
+    "output_microusd_per_token": 20,
+    "reasoning_billed_as": "output",
+    "x_post_microusd": 5000,
+    "youtube_request_microusd": 0,
+    "youtube_accounted_in": "quota_units"
+  },
+  "budgets": {
+    "total_microusd": 4000000,
+    "downstream_microusd": 0,
+    "downstream_requests": {
+      "SOL": 12
+    },
+    "note": "Sequential separate caps (D7): the smoke run and the Depth-1,000 run never draw from one pool. `active_run` names which profile is armed; the validator requires the active values to match that profile exactly, so arming one cannot arm the other. The D4 downstream ring-fence lives inside the Depth-1,000 budget only."
+  },
+  "limits_note": "output_tokens, requests.SOL and max_requests_per_sol_stage are conservative RESERVATION counters, not the money guard. Every Sol request reserves max_output_tokens (12,000) whether it carries 25 items or 4, and adaptive packing multiplies the request count. Smoke run 4 reserved 396,000 of 400,000 output tokens while actually using 19,184 - a 20.6x over-reservation - and was refused with 'output_tokens cap' at $1.48 of its $4.00. limits.microusd stays the real and binding spend guard: $4.00 buys 200,000 output tokens at the verified price, so the dollar cap binds long before these counters can. max_input_tokens stays frozen at 20,000 and max_output_tokens is unchanged, so per-request conservatism is intact.",
+  "limits": {
+    "microusd": 4000000,
+    "input_tokens": 2000000,
+    "output_tokens": 1600000,
+    "posts": 1200,
+    "users": 0,
+    "quota": 3000,
+    "requests": {
+      "SOL": 400,
+      "X": 120,
+      "YOUTUBE": 200
+    },
+    "max_requests_per_sol_stage": 200,
+    "duration_seconds": 5400,
+    "request_timeout": 30,
+    "sol_request_timeout": 300,
+    "max_output_tokens": 12000,
+    "max_input_tokens": 20000,
+    "stage_input_ceilings_note": "TEMPORARY, DOCUMENTED EXCEPTION - units correction deferred. estimate_input_tokens returns BYTES, and one call of it drives request admission, the dollar reservation, the aggregate input_tokens counter, and batch construction. Correcting it to real tokens would divide the dollar reservation by ~4 at the same moment it admitted ~4x more payload, so the cap would be enforced against an underestimate. That migration is deliberately not undertaken to unblock one request. This ceiling is therefore expressed in the SAME byte units as max_input_tokens: no tokenizer is introduced and the reservation formula is untouched, still over-reserving input roughly fourfold in the safe direction. Only live_findings may exceed the legacy guard, because single-pass synthesis over the combined corpus is an invariant and cannot be split. Every other stage falls through to max_input_tokens unchanged. Sizing: the compacted 38-record smoke-4 corpus measures 29,479 bytes; a Depth-1,000 corpus at the measured 15.2% PRIMARY rate projects to ~152 records and ~118,000 bytes, which the only real single-pass Sol synthesis on record (232 records, 29,722 actual input tokens) confirms is well inside what the model handles. 160000 leaves margin above that projection. DOWNSTREAM CEILINGS (2026-09-09): the three downstream stages sat behind the 20,000 legacy guard and Messaging Gap was refused pre-dispatch at 22,800 bytes on the Depth-1,000 corpus (6 findings). Measured on that corpus: messaging gap 22,800, hooks 8,193. Sized with headroom for a larger corpus - the pack caps at 10 findings, so ~1.7x the 6-finding payload, plus margin: gap 120,000, hooks 60,000, brief 160,000 (the brief additionally carries the gap output). Same byte units, same approach as live_findings, estimator untouched.",
+    "stage_input_ceilings": {
+      "live_findings": 160000,
+      "live_messaging_gap": 120000,
+      "live_hooks": 60000,
+      "live_marketing_brief": 160000
+    }
+  },
+  "youtube_quota": {
+    "search": 100,
+    "videos": 1,
+    "commentThreads": 1
+  },
+  "youtube": {
+    "search_family_count": 12,
+    "search_results_per_family": 50,
+    "metadata_candidate_ceiling": 300,
+    "breadth_source_target": 40,
+    "breadth_comments_per_source": 15,
+    "adaptive_round_substantive_target": 200,
+    "adaptive_source_chunk_size": 20,
+    "comment_page_size": 50,
+    "primary_yield_threshold": 0.08,
+    "yield_observation_minimum": 20,
+    "soft_single_video_concentration": 0.25,
+    "comment_order": "relevance",
+    "source_relevance_batch_size": 25,
+    "comment_analysis_batch_size": 25,
+    "provider": "openai",
+    "model": "gpt-5.6-sol",
+    "maximum_retries": 0,
+    "request_timeout_seconds": 30,
+    "max_model_spend_usd": 3.0
+  },
+  "x": {
+    "page_size": 10,
+    "pages": {
+      "TOPICAL_ANCHOR": 3,
+      "DIRECT_REPLY_SUPPLEMENT": 3,
+      "QUOTE_CONTRIBUTION": 3,
+      "ANCHOR_CONVERSATION_EXPANSION": 3
+    },
+    "anchors_per_concept": 1,
+    "max_context_reads": 10,
+    "max_per_conversation": 3,
+    "batch_size": 25,
+    "request_timeout_seconds": 30,
+    "pacing_seconds": 1.25,
+    "pages_note": "Raised 1 -> 3 per surface (2026-09-09). Depth-1,000 diagnosis: 4 concepts x 4 surfaces = 16 queries, 16 requests dispatched - every approved concept already received coverage on every surface, so concepts were NOT being skipped. 8 of 16 requests returned a full page, so more results existed. Pages were the binding constraint. Paging is per query, so a page budget is distributed across concepts by construction rather than concentrated on early winners, and each query still stops on its own next_token exhaustion or bounded stop. No new concept families, no new surfaces, no gate changes."
+  },
+  "governance": {
+    "per_user_active_run_limit": 1,
+    "global_active_run_limit": 1,
+    "per_run_cost_ceiling_usd": 0.0
+  },
+  "database_root": "var/live_validation/phase2c_20260908",
+  "output_root": "var/live_validation/phase2c_20260908/runs",
+  "active_run": null,
+  "runs": {
+    "smoke": {
+      "description": "Cheap combined smoke run. Run 5 rebalances to YouTube 100 / X 50 (depth 150): X discovery is bounded by concept count rather than by allocation, so X yields ~4 PRIMARY whatever it is given. Halving YouTube improves the PRIMARY balance from 34:4 to ~17:4 - better odds that one Finding cites both sources - at roughly half the cost and wall time. Runs 1-4 used 200/50.",
+      "allocation": {
+        "YOUTUBE": 100,
+        "X": 50
+      },
+      "microusd": 4000000,
+      "downstream_microusd": 0,
+      "youtube_max_model_spend_usd": 3.0,
+      "research_context": {
+        "topic": "Financial Freedom",
+        "market": "India",
+        "company": "Demo Financial Services Company",
+        "sector_context": "Financial services"
+      }
+    },
+    "depth1000": {
+      "description": "The Depth-1,000 Phase 2C acceptance run, whose output becomes the demo content. First run on a health topic: every gate, allocation and yield figure was calibrated on financial-freedom conversations, so health language may behave differently at the market gate and in classification. Low yield here is a calibration finding, not a failure.",
+      "allocation": {
+        "YOUTUBE": 820,
+        "X": 180
+      },
+      "microusd": 15000000,
+      "downstream_microusd": 1700000,
+      "youtube_max_model_spend_usd": 7.5,
+      "research_context": {
+        "topic": "weight loss",
+        "market": "India",
+        "company": "Amura Health",
+        "sector_context": "Health and wellness"
+      }
+    }
+  },
+  "qualification": {
+    "version": "qualified-experience-v1",
+    "market_policy": "explicit-market-experience-v1",
+    "promotion_policy": "exclude-solicitation-and-uncertainty-v1",
+    "capacity_plan": {
+      "bytes_per_experience": 800,
+      "request_overhead_bytes": 25000,
+      "basis": "Conservative planning projection; actual serialized request still checked. Depth 1000 blocked."
+    },
+    "execution_note": "Prospective default for new runs. Historical stored runs retain their old contract. Use the separately proposed disarmed qualified_experience_calibration.json for calibration; Depth 1000 is blocked pending capacity approval."
+  }
+}

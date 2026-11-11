@@ -1,0 +1,21 @@
+{
+  "search_family_count": 12,
+  "search_results_per_family": 50,
+  "metadata_candidate_ceiling": 300,
+  "breadth_source_target": 40,
+  "breadth_comments_per_source": 15,
+  "adaptive_round_substantive_target": 200,
+  "adaptive_source_chunk_size": 20,
+  "comment_page_size": 50,
+  "primary_yield_threshold": 0.08,
+  "yield_observation_minimum": 20,
+  "soft_single_video_concentration": 0.25,
+  "comment_order": "relevance",
+  "source_relevance_batch_size": 25,
+  "comment_analysis_batch_size": 25,
+  "provider": "openai",
+  "model": "gpt-5.6-terra",
+  "maximum_retries": 2,
+  "request_timeout_seconds": 90,
+  "max_model_spend_usd": 5.0
+}

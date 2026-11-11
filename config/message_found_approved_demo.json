@@ -1,0 +1,1153 @@
+{
+  "fixture_version": "message-found-approved-workspace-v1",
+  "findings": [
+    {
+      "n": "01",
+      "t": "Repayments make income feel unavailable.",
+      "d": "People describe repayments and debt obligations as reducing the freedom their income is meant to provide.",
+      "convs": 12,
+      "sources": 9,
+      "platforms": "X · YouTube",
+      "implication": "Earning more does not automatically create a sense of control when repayments claim income first. Lead with regained monthly choice before long-term wealth creation.",
+      "quotes": [
+        {
+          "text": "My Amazon Pay Later account with Axio @Capitalfloat was closed in 2023, but it is still wrongfully showing as ‘active’ on my CIBIL report.",
+          "meta": "X · 14 June 2026 · Evidence X-5257c2ff"
+        },
+        {
+          "text": "I bought a 40L house at 6.6 percentage during COVID. My interest went up to 8.9 max in my tenure but I managed to clear loan in 5 years.",
+          "meta": "YouTube · 2 May 2026 · Evidence AI-F5EEAFDE"
+        },
+        {
+          "text": "My salary credit and my EMI debit are on the same day. I never actually see the money.",
+          "meta": "X · 17 Jun 2026 · Evidence X-e91d5a34"
+        }
+      ]
+    },
+    {
+      "n": "02",
+      "t": "Family obligations reshape financial choices",
+      "d": "People connect money decisions to responsibilities toward parents, children, partners or the wider household.",
+      "convs": 11,
+      "sources": 9,
+      "platforms": "X · YouTube",
+      "implication": "Personal financial goals are negotiated inside family responsibility. Messaging that assumes an individual optimiser will not describe the real decision.",
+      "quotes": [
+        {
+          "text": "Everything I earn goes to running the house and my parents medicines. I am not able to think about my own future yet.",
+          "meta": "YouTube · 19 May 2026 · Evidence AI-B2C41D0A"
+        },
+        {
+          "text": "I am the eldest so my salary is not really mine. It is the family budget.",
+          "meta": "X · 2 Jun 2026 · Evidence X-3fb17c48"
+        },
+        {
+          "text": "We delayed buying a house because my sister wedding came first. That is just how it works here.",
+          "meta": "YouTube · 21 Jun 2026 · Evidence AI-6D2B4F71"
+        }
+      ]
+    },
+    {
+      "n": "03",
+      "t": "Saving and investing involve uncertainty, not just discipline",
+      "d": "People report uncertainty, regret and competing needs while trying to save or invest for the future.",
+      "convs": 13,
+      "sources": 10,
+      "platforms": "X · YouTube",
+      "implication": "Consistency advice lands badly when the barrier is doubt rather than willpower. Reduce perceived risk of the next decision.",
+      "quotes": [
+        {
+          "text": "I started an SIP and stopped it twice already because something urgent came up both times. Now I dont know if I should start again.",
+          "meta": "X · 7 June 2026 · Evidence X-91aa4e10"
+        },
+        {
+          "text": "Put money in a fund last year and it is still down. Now I second guess every decision.",
+          "meta": "YouTube · 13 Jun 2026 · Evidence AI-0A5C9E22"
+        },
+        {
+          "text": "Everyone has a different answer. FD, gold, mutual fund, property. How do I know which one is not a mistake?",
+          "meta": "X · 25 Jun 2026 · Evidence X-58d09ba1"
+        }
+      ]
+    },
+    {
+      "n": "04",
+      "t": "Work is weighed against autonomy and peace of mind",
+      "d": "People describe work and career choices through the freedom, stress and control those choices create.",
+      "convs": 8,
+      "sources": 6,
+      "platforms": "YouTube",
+      "implication": "Financial freedom is often described as time and calm, not accumulation. A wealth-only frame misses the stated motivation.",
+      "quotes": [
+        {
+          "text": "More salary but no time for family is not freedom. I want enough to breathe and be present at home.",
+          "meta": "YouTube · 28 April 2026 · Evidence AI-7E1C93B4"
+        },
+        {
+          "text": "I turned down a role that paid more because it meant weekends gone. No regrets.",
+          "meta": "X · 5 Jun 2026 · Evidence X-6a2b9134"
+        },
+        {
+          "text": "Freedom is choosing what I do on a Tuesday, not the number in the account.",
+          "meta": "YouTube · 14 Jul 2026 · Evidence AI-D3390B6E"
+        }
+      ]
+    },
+    {
+      "n": "05",
+      "t": "Financial advice feels written for someone else",
+      "d": "People say mainstream guidance assumes a salary, a spare surplus and a stable month they do not have.",
+      "convs": 9,
+      "sources": 7,
+      "platforms": "X · YouTube",
+      "implication": "Guidance that opens with an assumed surplus is dismissed before it is read. Name the constraint first, then offer the step.",
+      "quotes": [
+        {
+          "text": "Every video says invest 20 percent. Twenty percent of what? After rent and EMI there is no twenty percent.",
+          "meta": "YouTube · 9 Jun 2026 · Evidence AI-3C8D2110"
+        },
+        {
+          "text": "All this advice is for people who already have money lying around.",
+          "meta": "X · 22 May 2026 · Evidence X-4b19aa07"
+        },
+        {
+          "text": "I need someone to tell me what to do with 3,000 rupees, not 30,000.",
+          "meta": "YouTube · 1 Jul 2026 · Evidence AI-9F02B7C4"
+        }
+      ]
+    },
+    {
+      "n": "06",
+      "t": "Small wins matter more than long-term projections",
+      "d": "People describe motivation coming from visible short-term progress, not from decades-out compounding charts.",
+      "convs": 10,
+      "sources": 8,
+      "platforms": "YouTube",
+      "implication": "Lead with the first month, not the thirtieth year. Compounding charts are a proof point, not an opening.",
+      "quotes": [
+        {
+          "text": "Seeing 5,000 saved in one month did more for me than any calculator showing crores at sixty.",
+          "meta": "YouTube · 16 Jun 2026 · Evidence AI-77A1E5B3"
+        },
+        {
+          "text": "I do not care about 2050. I care about not borrowing next month.",
+          "meta": "YouTube · 3 May 2026 · Evidence AI-1D4409FA"
+        },
+        {
+          "text": "The first time I did not need a loan for a repair, that felt like freedom.",
+          "meta": "X · 28 Jun 2026 · Evidence X-c0f7213e"
+        }
+      ]
+    },
+    {
+      "n": "07",
+      "t": "Trust is built by people, not institutions",
+      "d": "People weigh advice from a named person they follow far more heavily than the same advice from a brand.",
+      "convs": 11,
+      "sources": 9,
+      "platforms": "X · YouTube",
+      "implication": "A credible named voice will outperform an institutional one. Institutional claims need a person attached.",
+      "quotes": [
+        {
+          "text": "I trust this channel more than my bank because he actually explains what happens if it goes wrong.",
+          "meta": "YouTube · 12 May 2026 · Evidence AI-6B3E80D2"
+        },
+        {
+          "text": "Bank relationship managers sell. Random people on the internet explain.",
+          "meta": "X · 30 Apr 2026 · Evidence X-8e2d4c91"
+        },
+        {
+          "text": "Show me one real person who did it with my salary and I will listen.",
+          "meta": "YouTube · 24 Jun 2026 · Evidence AI-E4517B08"
+        }
+      ]
+    },
+    {
+      "n": "08",
+      "t": "Jargon is read as a warning sign",
+      "d": "People treat unexplained financial terminology as evidence something is being hidden from them.",
+      "convs": 8,
+      "sources": 7,
+      "platforms": "X · YouTube",
+      "implication": "Plain language is not a simplification, it is a trust signal. Every unexplained term costs credibility.",
+      "quotes": [
+        {
+          "text": "If you cannot explain the charges in one line you are hiding the charges.",
+          "meta": "X · 6 Jun 2026 · Evidence X-2fa8d551"
+        },
+        {
+          "text": "XIRR, NAV, expense ratio. Just tell me how much I get and how much you take.",
+          "meta": "YouTube · 20 May 2026 · Evidence AI-A0B94C67"
+        },
+        {
+          "text": "The moment the guy started using big words I closed the app.",
+          "meta": "YouTube · 8 Jul 2026 · Evidence AI-5528DE1B"
+        }
+      ]
+    },
+    {
+      "n": "09",
+      "t": "Starting is harder than continuing",
+      "d": "People describe the first step as the barrier, and report that consistency became easier once begun.",
+      "convs": 10,
+      "sources": 8,
+      "platforms": "X · YouTube",
+      "implication": "Reduce the size and risk of the first action. Once started, retention is described as self-sustaining.",
+      "quotes": [
+        {
+          "text": "The hardest part was the first 500. After that it just became normal.",
+          "meta": "X · 18 Jun 2026 · Evidence X-71c3b0da"
+        },
+        {
+          "text": "I spent two years reading about it before I actually started. Two wasted years.",
+          "meta": "YouTube · 27 May 2026 · Evidence AI-B85F2A39"
+        },
+        {
+          "text": "Nobody tells you it is fine to start with a tiny amount.",
+          "meta": "YouTube · 4 Jul 2026 · Evidence AI-C1907E4D"
+        }
+      ]
+    },
+    {
+      "n": "10",
+      "t": "Money conversations are avoided inside families",
+      "d": "People report that financial decisions affect the household but are rarely discussed openly within it.",
+      "convs": 9,
+      "sources": 8,
+      "platforms": "X · YouTube",
+      "implication": "Tools and messaging that help people have the conversation are described as more useful than tools that optimise alone.",
+      "quotes": [
+        {
+          "text": "My parents have no idea what I earn and I have no idea what they owe.",
+          "meta": "X · 11 Jun 2026 · Evidence X-9d4e6f20"
+        },
+        {
+          "text": "We have never once sat down as a family and talked about money properly.",
+          "meta": "YouTube · 23 May 2026 · Evidence AI-2E76D9B5"
+        },
+        {
+          "text": "I found out about my father loan only when the calls started coming.",
+          "meta": "YouTube · 30 Jun 2026 · Evidence AI-84C0F71A"
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "X-5257c2ff",
+      "platform": "X",
+      "date": "14 Jun 2026",
+      "finding": "Finding 01",
+      "text": "My Amazon Pay Later account with Axio @Capitalfloat was closed in 2023, but it is still wrongfully showing as ‘active’ on my CIBIL report. Only after applying for a loan recently I checked my CIBIL report to notice that it is still in activate state.",
+      "basis": "Describes debt records constraining access to new credit"
+    },
+    {
+      "id": "AI-F5EEAFDE",
+      "platform": "YouTube",
+      "date": "2 May 2026",
+      "finding": "Finding 01",
+      "text": "I bought a 40L house at 6.6 percentage during COVID. My interest went up to 8.9 max in my tenure but I managed to clear loan in 5 years. If you are financially disciplined you can buy and manage to clear loans and still do good.",
+      "basis": "Repayment burden described as the central financial constraint"
+    },
+    {
+      "id": "X-7D1F00",
+      "platform": "X",
+      "date": "8 May 2026",
+      "finding": null,
+      "text": "Which bank gives the best FD rate right now?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-7ckIUFmY",
+      "platform": "X",
+      "date": "21 Apr 2026",
+      "finding": "Finding 01",
+      "text": "@LenDenClub @RBI Hi Loanid- POSTPE21469065 My 3,000 Pay Later loan was fully paid and closed 6 months ago, but it still shows Active on CIBIL. I have already contacted you via email and website but received no response.",
+      "basis": "Debt status affecting perceived financial freedom"
+    },
+    {
+      "id": "AI-B2C41D0A",
+      "platform": "YouTube",
+      "date": "19 May 2026",
+      "finding": "Finding 02",
+      "text": "Everything I earn goes to running the house and my parents medicines. I am not able to think about my own future yet.",
+      "basis": "Household obligation displacing personal financial planning"
+    },
+    {
+      "id": "AI-7D30A5",
+      "platform": "YouTube",
+      "date": "17 Apr 2026",
+      "finding": null,
+      "text": "Anyone used the new tax regime calculator on the income tax site?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-e91d5a34",
+      "platform": "X",
+      "date": "17 Jun 2026",
+      "finding": "Finding 01",
+      "text": "My salary credit and my EMI debit are on the same day. I never actually see the money.",
+      "basis": "Income never experienced as available before it is committed"
+    },
+    {
+      "id": "X-3fb17c48",
+      "platform": "X",
+      "date": "2 Jun 2026",
+      "finding": "Finding 02",
+      "text": "I am the eldest so my salary is not really mine. It is the family budget.",
+      "basis": "Income described as a household resource rather than personal"
+    },
+    {
+      "id": "AI-6D2B4F71",
+      "platform": "YouTube",
+      "date": "21 Jun 2026",
+      "finding": "Finding 02",
+      "text": "We delayed buying a house because my sister wedding came first. That is just how it works here.",
+      "basis": "Family obligation reordering a major financial decision"
+    },
+    {
+      "id": "AI-0A5C9E22",
+      "platform": "YouTube",
+      "date": "13 Jun 2026",
+      "finding": "Finding 03",
+      "text": "Put money in a fund last year and it is still down. Now I second guess every decision.",
+      "basis": "Past loss producing decision paralysis rather than indiscipline"
+    },
+    {
+      "id": "X-58d09ba1",
+      "platform": "X",
+      "date": "25 Jun 2026",
+      "finding": "Finding 03",
+      "text": "Everyone has a different answer. FD, gold, mutual fund, property. How do I know which one is not a mistake?",
+      "basis": "Conflicting guidance described as the barrier to acting"
+    },
+    {
+      "id": "X-91aa4e10",
+      "platform": "X",
+      "date": "7 Jun 2026",
+      "finding": "Finding 03",
+      "text": "I started an SIP and stopped it twice already because something urgent came up both times. Now I dont know if I should start again.",
+      "basis": "Interrupted saving described as uncertainty rather than indiscipline"
+    },
+    {
+      "id": "AI-7E1C93B4",
+      "platform": "YouTube",
+      "date": "28 Apr 2026",
+      "finding": "Finding 04",
+      "text": "More salary but no time for family is not freedom. I want enough to breathe and be present at home.",
+      "basis": "Freedom defined as time and calm rather than accumulation"
+    },
+    {
+      "id": "X-7D424A",
+      "platform": "X",
+      "date": "29 Jun 2026",
+      "finding": null,
+      "text": "Gold or equity for the next five years, what do you think?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1A2B3C",
+      "platform": "X",
+      "date": "3 Jun 2026",
+      "finding": "Finding 01",
+      "text": "Every month I promise myself I will save something and every month the EMI eats it first.",
+      "basis": "Repayment claiming income before any discretionary choice"
+    },
+    {
+      "id": "AI-1A4A2B",
+      "platform": "YouTube",
+      "date": "11 Jun 2026",
+      "finding": "Finding 01",
+      "text": "My take home looks fine on paper but after two loans there is nothing left to plan with.",
+      "basis": "Debt reducing the usable portion of income"
+    },
+    {
+      "id": "AI-7D53EF",
+      "platform": "YouTube",
+      "date": "5 Jul 2026",
+      "finding": null,
+      "text": "Looking for a good CA in Pune for filing returns.",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1A691A",
+      "platform": "X",
+      "date": "24 May 2026",
+      "finding": "Finding 02",
+      "text": "I send money home every month. That is not a choice, that is just what you do.",
+      "basis": "Household transfer treated as non-negotiable"
+    },
+    {
+      "id": "AI-1A8809",
+      "platform": "YouTube",
+      "date": "8 May 2026",
+      "finding": "Finding 02",
+      "text": "My wife and I decided her parents medical costs come before our own savings goals.",
+      "basis": "Family obligation prioritised over personal saving"
+    },
+    {
+      "id": "X-7D6594",
+      "platform": "X",
+      "date": "13 Apr 2026",
+      "finding": null,
+      "text": "Is UPI down for anyone else this morning?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1AA6F8",
+      "platform": "X",
+      "date": "17 Apr 2026",
+      "finding": "Finding 03",
+      "text": "I keep reading that I should invest early but nobody tells me what to do when income is irregular.",
+      "basis": "Uncertainty rather than indiscipline as the barrier"
+    },
+    {
+      "id": "AI-1AC5E7",
+      "platform": "YouTube",
+      "date": "29 Jun 2026",
+      "finding": "Finding 03",
+      "text": "Lost money in a small cap fund in 2023. Since then I just keep it in the bank even though I know that is wrong.",
+      "basis": "Past loss suppressing further investing"
+    },
+    {
+      "id": "AI-7D7739",
+      "platform": "YouTube",
+      "date": "3 Jun 2026",
+      "finding": null,
+      "text": "What is the current repo rate?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1AE4D6",
+      "platform": "X",
+      "date": "5 Jul 2026",
+      "finding": "Finding 04",
+      "text": "I took a pay cut to move closer to home and it is the best financial decision I made.",
+      "basis": "Autonomy valued above higher income"
+    },
+    {
+      "id": "AI-1B03C5",
+      "platform": "YouTube",
+      "date": "13 Apr 2026",
+      "finding": "Finding 04",
+      "text": "Freedom for me is not a big number. It is being able to say no to work on a Sunday.",
+      "basis": "Freedom defined as time and control"
+    },
+    {
+      "id": "X-7D88DE",
+      "platform": "X",
+      "date": "11 Jun 2026",
+      "finding": null,
+      "text": "Just got my credit score to 780. Feeling good.",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1B22B4",
+      "platform": "X",
+      "date": "3 Jun 2026",
+      "finding": "Finding 01",
+      "text": "Closed my card two years ago and it still shows outstanding. Nobody at support can explain it.",
+      "basis": "Debt records constraining perceived freedom"
+    },
+    {
+      "id": "AI-1B41A3",
+      "platform": "YouTube",
+      "date": "11 Jun 2026",
+      "finding": "Finding 02",
+      "text": "Between rent, school fees and my mother medicines there is no month where something does not come up.",
+      "basis": "Competing fixed commitments"
+    },
+    {
+      "id": "AI-7D9A83",
+      "platform": "YouTube",
+      "date": "24 May 2026",
+      "finding": null,
+      "text": "Recommend a budgeting app that works offline?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1B6092",
+      "platform": "X",
+      "date": "24 May 2026",
+      "finding": "Finding 03",
+      "text": "I started an RD instead of an SIP because at least I know what I get back.",
+      "basis": "Certainty preferred over expected return"
+    },
+    {
+      "id": "AI-1B7F81",
+      "platform": "YouTube",
+      "date": "8 May 2026",
+      "finding": "Finding 04",
+      "text": "Two promotions later I am earning more and sleeping less. That is not what I wanted.",
+      "basis": "Income growth conflicting with wellbeing"
+    },
+    {
+      "id": "X-7DAC28",
+      "platform": "X",
+      "date": "8 May 2026",
+      "finding": null,
+      "text": "How long does a home loan sanction usually take?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1B9E70",
+      "platform": "X",
+      "date": "17 Apr 2026",
+      "finding": "Finding 01",
+      "text": "My salary credit and my EMI debit are on the same day. I never actually see the money.",
+      "basis": "Income never experienced as available"
+    },
+    {
+      "id": "AI-1BBD5F",
+      "platform": "YouTube",
+      "date": "29 Jun 2026",
+      "finding": "Finding 02",
+      "text": "We postponed having a second child purely because of the numbers.",
+      "basis": "Financial constraint shaping life decisions"
+    },
+    {
+      "id": "AI-7DBDCD",
+      "platform": "YouTube",
+      "date": "17 Apr 2026",
+      "finding": null,
+      "text": "Comparing two health insurance plans, any advice?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1BDC4E",
+      "platform": "X",
+      "date": "5 Jul 2026",
+      "finding": "Finding 03",
+      "text": "Started and stopped three SIPs. Each time an emergency. Now I feel stupid restarting.",
+      "basis": "Interruption interpreted as personal failure"
+    },
+    {
+      "id": "AI-1BFB3D",
+      "platform": "YouTube",
+      "date": "13 Apr 2026",
+      "finding": "Finding 04",
+      "text": "I do not want to be rich. I want to not check my balance before buying groceries.",
+      "basis": "Modest security preferred to accumulation"
+    },
+    {
+      "id": "X-7DCF72",
+      "platform": "X",
+      "date": "29 Jun 2026",
+      "finding": null,
+      "text": "Does anyone actually read the fund fact sheet?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1C1A2C",
+      "platform": "X",
+      "date": "3 Jun 2026",
+      "finding": "Finding 01",
+      "text": "Personal loan to close a credit card, then a card to manage the loan. It never ends.",
+      "basis": "Debt cycling between instruments"
+    },
+    {
+      "id": "AI-1C391B",
+      "platform": "YouTube",
+      "date": "11 Jun 2026",
+      "finding": "Finding 02",
+      "text": "My brother lost his job so now I am supporting two households on one salary.",
+      "basis": "Extended obligation absorbing income"
+    },
+    {
+      "id": "AI-7DE117",
+      "platform": "YouTube",
+      "date": "5 Jul 2026",
+      "finding": null,
+      "text": "NPS versus PPF for retirement, thoughts?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-1C580A",
+      "platform": "X",
+      "date": "24 May 2026",
+      "finding": "Finding 03",
+      "text": "Everyone says start early. I am 34 and starting now. Am I already too late?",
+      "basis": "Anxiety about a missed starting point"
+    },
+    {
+      "id": "AI-1C76F9",
+      "platform": "YouTube",
+      "date": "8 May 2026",
+      "finding": "Finding 04",
+      "text": "A job that pays less but lets me be home by six is worth more to me than a raise.",
+      "basis": "Time weighted above compensation"
+    },
+    {
+      "id": "X-7DF2BC",
+      "platform": "X",
+      "date": "13 Apr 2026",
+      "finding": null,
+      "text": "My salary account changed banks and now nothing works.",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "AI-7E0461",
+      "platform": "YouTube",
+      "date": "3 Jun 2026",
+      "finding": null,
+      "text": "Any good books on personal finance for beginners?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-7E1606",
+      "platform": "X",
+      "date": "11 Jun 2026",
+      "finding": null,
+      "text": "What is the minimum SIP amount these days?",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "AI-7E27AB",
+      "platform": "YouTube",
+      "date": "24 May 2026",
+      "finding": null,
+      "text": "Getting a lot of loan spam calls lately.",
+      "basis": "Analysed but not substantive enough to support a recurring experience"
+    },
+    {
+      "id": "X-6a2b9134",
+      "platform": "X",
+      "date": "5 Jun 2026",
+      "finding": "Finding 04",
+      "text": "I turned down a role that paid more because it meant weekends gone. No regrets.",
+      "basis": "Freedom defined as time, autonomy and presence rather than accumulation"
+    },
+    {
+      "id": "AI-D3390B6E",
+      "platform": "YouTube",
+      "date": "14 Jul 2026",
+      "finding": "Finding 04",
+      "text": "Freedom is choosing what I do on a Tuesday, not the number in the account.",
+      "basis": "Freedom defined as time, autonomy and presence rather than accumulation"
+    },
+    {
+      "id": "AI-3C8D2110",
+      "platform": "YouTube",
+      "date": "9 Jun 2026",
+      "finding": "Finding 05",
+      "text": "Every video says invest 20 percent. Twenty percent of what? After rent and EMI there is no twenty percent.",
+      "basis": "Mainstream guidance dismissed for assuming a surplus the audience does not have"
+    },
+    {
+      "id": "X-4b19aa07",
+      "platform": "X",
+      "date": "22 May 2026",
+      "finding": "Finding 05",
+      "text": "All this advice is for people who already have money lying around.",
+      "basis": "Mainstream guidance dismissed for assuming a surplus the audience does not have"
+    },
+    {
+      "id": "AI-9F02B7C4",
+      "platform": "YouTube",
+      "date": "1 Jul 2026",
+      "finding": "Finding 05",
+      "text": "I need someone to tell me what to do with 3,000 rupees, not 30,000.",
+      "basis": "Mainstream guidance dismissed for assuming a surplus the audience does not have"
+    },
+    {
+      "id": "AI-77A1E5B3",
+      "platform": "YouTube",
+      "date": "16 Jun 2026",
+      "finding": "Finding 06",
+      "text": "Seeing 5,000 saved in one month did more for me than any calculator showing crores at sixty.",
+      "basis": "Short-term visible progress described as more motivating than long-term projections"
+    },
+    {
+      "id": "AI-1D4409FA",
+      "platform": "YouTube",
+      "date": "3 May 2026",
+      "finding": "Finding 06",
+      "text": "I do not care about 2050. I care about not borrowing next month.",
+      "basis": "Short-term visible progress described as more motivating than long-term projections"
+    },
+    {
+      "id": "X-c0f7213e",
+      "platform": "X",
+      "date": "28 Jun 2026",
+      "finding": "Finding 06",
+      "text": "The first time I did not need a loan for a repair, that felt like freedom.",
+      "basis": "Short-term visible progress described as more motivating than long-term projections"
+    },
+    {
+      "id": "AI-6B3E80D2",
+      "platform": "YouTube",
+      "date": "12 May 2026",
+      "finding": "Finding 07",
+      "text": "I trust this channel more than my bank because he actually explains what happens if it goes wrong.",
+      "basis": "A named individual weighed more heavily than an institutional source"
+    },
+    {
+      "id": "X-8e2d4c91",
+      "platform": "X",
+      "date": "30 Apr 2026",
+      "finding": "Finding 07",
+      "text": "Bank relationship managers sell. Random people on the internet explain.",
+      "basis": "A named individual weighed more heavily than an institutional source"
+    },
+    {
+      "id": "AI-E4517B08",
+      "platform": "YouTube",
+      "date": "24 Jun 2026",
+      "finding": "Finding 07",
+      "text": "Show me one real person who did it with my salary and I will listen.",
+      "basis": "A named individual weighed more heavily than an institutional source"
+    },
+    {
+      "id": "X-2fa8d551",
+      "platform": "X",
+      "date": "6 Jun 2026",
+      "finding": "Finding 08",
+      "text": "If you cannot explain the charges in one line you are hiding the charges.",
+      "basis": "Unexplained terminology read as something being concealed"
+    },
+    {
+      "id": "AI-A0B94C67",
+      "platform": "YouTube",
+      "date": "20 May 2026",
+      "finding": "Finding 08",
+      "text": "XIRR, NAV, expense ratio. Just tell me how much I get and how much you take.",
+      "basis": "Unexplained terminology read as something being concealed"
+    },
+    {
+      "id": "AI-5528DE1B",
+      "platform": "YouTube",
+      "date": "8 Jul 2026",
+      "finding": "Finding 08",
+      "text": "The moment the guy started using big words I closed the app.",
+      "basis": "Unexplained terminology read as something being concealed"
+    },
+    {
+      "id": "X-71c3b0da",
+      "platform": "X",
+      "date": "18 Jun 2026",
+      "finding": "Finding 09",
+      "text": "The hardest part was the first 500. After that it just became normal.",
+      "basis": "The first step described as the barrier; consistency easier once begun"
+    },
+    {
+      "id": "AI-B85F2A39",
+      "platform": "YouTube",
+      "date": "27 May 2026",
+      "finding": "Finding 09",
+      "text": "I spent two years reading about it before I actually started. Two wasted years.",
+      "basis": "The first step described as the barrier; consistency easier once begun"
+    },
+    {
+      "id": "AI-C1907E4D",
+      "platform": "YouTube",
+      "date": "4 Jul 2026",
+      "finding": "Finding 09",
+      "text": "Nobody tells you it is fine to start with a tiny amount.",
+      "basis": "The first step described as the barrier; consistency easier once begun"
+    },
+    {
+      "id": "X-9d4e6f20",
+      "platform": "X",
+      "date": "11 Jun 2026",
+      "finding": "Finding 10",
+      "text": "My parents have no idea what I earn and I have no idea what they owe.",
+      "basis": "Financial decisions affecting the household but not discussed within it"
+    },
+    {
+      "id": "AI-2E76D9B5",
+      "platform": "YouTube",
+      "date": "23 May 2026",
+      "finding": "Finding 10",
+      "text": "We have never once sat down as a family and talked about money properly.",
+      "basis": "Financial decisions affecting the household but not discussed within it"
+    },
+    {
+      "id": "AI-84C0F71A",
+      "platform": "YouTube",
+      "date": "30 Jun 2026",
+      "finding": "Finding 10",
+      "text": "I found out about my father loan only when the calls started coming.",
+      "basis": "Financial decisions affecting the household but not discussed within it"
+    }
+  ],
+  "usage_series": {
+    "daily": [
+      {
+        "l": "Mon",
+        "v": 12
+      },
+      {
+        "l": "Tue",
+        "v": 0
+      },
+      {
+        "l": "Wed",
+        "v": 40
+      },
+      {
+        "l": "Thu",
+        "v": 6
+      },
+      {
+        "l": "Fri",
+        "v": 28
+      },
+      {
+        "l": "Sat",
+        "v": 0
+      },
+      {
+        "l": "Sun",
+        "v": 16
+      }
+    ],
+    "weekly": [
+      {
+        "l": "Aug 4",
+        "v": 34
+      },
+      {
+        "l": "Aug 11",
+        "v": 0
+      },
+      {
+        "l": "Aug 18",
+        "v": 74
+      },
+      {
+        "l": "Aug 25",
+        "v": 22
+      },
+      {
+        "l": "Sep 1",
+        "v": 102
+      }
+    ],
+    "monthly": [
+      {
+        "l": "Apr",
+        "v": 0
+      },
+      {
+        "l": "May",
+        "v": 48
+      },
+      {
+        "l": "Jun",
+        "v": 126
+      },
+      {
+        "l": "Jul",
+        "v": 88
+      },
+      {
+        "l": "Aug",
+        "v": 130
+      },
+      {
+        "l": "Sep",
+        "v": 102
+      }
+    ]
+  },
+  "usage_totals": {
+    "month": 102,
+    "actions": 5,
+    "peak": 40,
+    "peakDay": "2 September"
+  },
+  "gap_analysis": [
+    {
+      "audience": "People describe salary disappearing into repayments before they can make any choice with it.",
+      "gap": "Your language celebrates accumulation. Theirs starts from recovering room to breathe.",
+      "why": "Opening on wealth-building asks people to imagine a surplus they have told us they do not have, so the message is dismissed before the offer is read.",
+      "opportunity": "Lead with regained control over monthly decisions, then introduce long-term wealth creation as the consequence.",
+      "summary": "Speaks to 1 of 10 recurring experiences",
+      "rewrite": "Get your month back first. Then build on it.",
+      "support": "Supported by Findings 01, 05 · Evidence X-5257c2ff, AI-F5EEAFDE, AI-3C8D2110"
+    },
+    {
+      "audience": "People report eating the advice to invest a fixed percentage as proof the advice was not written for them.",
+      "gap": "A fixed percentage assumes a predictable surplus. The audience describes an unpredictable month.",
+      "why": "A specific number invites an immediate mental test, and when the number fails that test the whole message fails with it.",
+      "opportunity": "Anchor on a small absolute amount that survives a bad month rather than a percentage of an assumed salary.",
+      "summary": "Speaks to 2 of 10 recurring experiences",
+      "rewrite": "Start with what is left after the month, not a share of what you hoped for.",
+      "support": "Supported by Findings 05, 09 · Evidence AI-9F02B7C4, X-4b19aa07, X-71c3b0da"
+    }
+  ],
+  "hooks": [
+    {
+      "n": "Hook 01",
+      "t": "Your salary arrived. Why does it still feel unavailable?",
+      "why": "Income can rise while repayments continue to control the month.",
+      "src": "Finding 01"
+    },
+    {
+      "n": "Hook 02",
+      "t": "A financial plan that ignores your family is not your plan.",
+      "why": "Personal goals are negotiated inside household responsibilities.",
+      "src": "Finding 02"
+    },
+    {
+      "n": "Hook 03",
+      "t": "The hardest part of investing may be trusting your next decision.",
+      "why": "Past regret and competing needs make consistency emotionally difficult.",
+      "src": "Finding 03"
+    },
+    {
+      "n": "Hook 04",
+      "t": "What if financial freedom meant getting your time back?",
+      "why": "Higher income can conflict with autonomy, calm and life outside work.",
+      "src": "Finding 04"
+    },
+    {
+      "n": "Hook 05",
+      "t": "Twenty percent of what, exactly?",
+      "why": "People dismiss guidance that assumes a surplus they do not have.",
+      "src": "Finding 05"
+    },
+    {
+      "n": "Hook 06",
+      "t": "Forget 2050. What changes next month?",
+      "why": "Motivation comes from visible short-term progress, not distant projections.",
+      "src": "Finding 06"
+    },
+    {
+      "n": "Hook 07",
+      "t": "Advice you can check against a real person, not a brochure.",
+      "why": "A named, credible voice is weighed far more heavily than an institution.",
+      "src": "Finding 07"
+    },
+    {
+      "n": "Hook 08",
+      "t": "If we cannot explain the charges in one line, do not trust us.",
+      "why": "Unexplained terminology is read as something being hidden.",
+      "src": "Finding 08"
+    },
+    {
+      "n": "Hook 09",
+      "t": "Start with five hundred. Seriously.",
+      "why": "The first step is the barrier; consistency is easier once begun.",
+      "src": "Finding 09"
+    },
+    {
+      "n": "Hook 10",
+      "t": "The money conversation your family has never had.",
+      "why": "Financial decisions affect the household but are rarely discussed inside it.",
+      "src": "Finding 10"
+    },
+    {
+      "n": "Hook 11",
+      "t": "The month owns your salary. Let us change who decides.",
+      "why": "Repayments claim income before any choice is available.",
+      "src": "Finding 01"
+    },
+    {
+      "n": "Hook 12",
+      "t": "You are not bad with money. Your month is just already spoken for.",
+      "why": "Removes the self-blame framing people report.",
+      "src": "Finding 01"
+    },
+    {
+      "n": "Hook 13",
+      "t": "Plan for the family you actually have.",
+      "why": "Household obligation is described as non-negotiable, not optional.",
+      "src": "Finding 02"
+    },
+    {
+      "n": "Hook 14",
+      "t": "Two salaries, three generations, one plan.",
+      "why": "Names the real unit of financial decision-making.",
+      "src": "Finding 02"
+    },
+    {
+      "n": "Hook 15",
+      "t": "Stopped your SIP twice? That is information, not failure.",
+      "why": "Reframes interruption as circumstance rather than indiscipline.",
+      "src": "Finding 03"
+    },
+    {
+      "n": "Hook 16",
+      "t": "What if the safe choice was also the honest one?",
+      "why": "Certainty is described as more valuable than expected return.",
+      "src": "Finding 03"
+    },
+    {
+      "n": "Hook 17",
+      "t": "A raise that costs you your evenings is not a raise.",
+      "why": "Time and calm are described as the real measure of freedom.",
+      "src": "Finding 04"
+    },
+    {
+      "n": "Hook 18",
+      "t": "Enough to be present. That is the number.",
+      "why": "Reframes the goal from accumulation to presence.",
+      "src": "Finding 04"
+    },
+    {
+      "n": "Hook 19",
+      "t": "Advice for three thousand rupees, not thirty.",
+      "why": "Meets the actual amount people describe having.",
+      "src": "Finding 05"
+    },
+    {
+      "n": "Hook 20",
+      "t": "No jargon. Just what you get and what we take.",
+      "why": "Plain language is read as a trust signal.",
+      "src": "Finding 08"
+    }
+  ],
+  "hook_sets": {
+    "01": [
+      {"t": "Your salary arrived. Why does it still feel unavailable?", "why": "Income can rise while repayments continue to control the month."},
+      {"t": "The month owns your salary. Let us change who decides.", "why": "Repayments claim income before any choice is available."},
+      {"t": "You are not bad with money. Your month is just already spoken for.", "why": "Removes the self-blame framing people report around repayment pressure."},
+      {"t": "A bigger salary does not help when the repayments get there first.", "why": "Earning more does not create control when debt obligations still claim income first."},
+      {"t": "What reaches your account is not always yours to choose with.", "why": "People describe salary as unavailable because repayments take it before they can decide."},
+      {"t": "Financial freedom can start with one payment no longer owning the month.", "why": "The evidence frames freedom as recovering monthly choice, not only building long-term wealth."},
+      {"t": "Your paycheck should not disappear before the month begins.", "why": "Audience language repeatedly describes income leaving for debt as soon as it arrives."},
+      {"t": "If repayments choose first, is it really disposable income?", "why": "The central tension is earning money without experiencing it as available."},
+      {"t": "Earn more is not the same as having more control.", "why": "Repayment obligations can grow alongside income and keep control out of reach."},
+      {"t": "Get your month back before someone tells you to build wealth.", "why": "The audience starts with relief from obligations before it considers accumulation."}
+    ],
+    "07": [
+      {"t": "Advice you can check against a real person, not a brochure.", "why": "A named, credible voice is weighed more heavily than an institution."},
+      {"t": "Trust has a face. Financial advice should too.", "why": "People describe trust as attached to a person who explains outcomes plainly."},
+      {"t": "Do not just tell me it works. Show me who it worked for.", "why": "The audience asks for a real person with a recognisable situation before accepting a claim."},
+      {"t": "A bank can make a claim. A person can explain what happens next.", "why": "People contrast institutional selling with individual explanation."},
+      {"t": "The advice feels different when someone puts their name behind it.", "why": "Named accountability is described as a stronger trust signal than brand authority alone."},
+      {"t": "Your proof point needs a person, not another promise.", "why": "Real examples from identifiable people make institutional claims easier to evaluate."},
+      {"t": "Show me the downside in plain words and I might trust the upside.", "why": "Trusted voices are valued because they explain what can go wrong as well as what can work."},
+      {"t": "People follow explanations. Institutions keep asking for belief.", "why": "The evidence shows audiences favour voices that make the decision understandable."},
+      {"t": "Trust grows when the person explaining stays in the room.", "why": "Continuity and a recognisable voice reduce the distance created by institutional messaging."},
+      {"t": "Put a credible person between the claim and the logo.", "why": "Institutional advice becomes more believable when a named person carries and explains it."}
+    ],
+    "10": [
+      {"t": "The money conversation your family has never had.", "why": "Financial decisions affect the household but are rarely discussed inside it."},
+      {"t": "Everyone is affected by the family budget. Who actually knows it?", "why": "People describe shared consequences alongside limited visibility into family finances."},
+      {"t": "A family plan cannot begin with one person guessing.", "why": "Household decisions need shared information before they can become a shared plan."},
+      {"t": "The loan nobody discussed still becomes everybody's problem.", "why": "Hidden debt is described as surfacing only when its consequences reach the family."},
+      {"t": "Before the next financial decision, have the first honest money conversation.", "why": "The evidence identifies avoided discussion as a barrier that comes before optimisation."},
+      {"t": "Money decisions are already shared. The conversation should be too.", "why": "Financial choices affect the whole household even when only one person makes them."},
+      {"t": "What a family does not discuss can still shape its future.", "why": "Unspoken income, debt and obligations continue to determine household choices."},
+      {"t": "A better family budget starts with what nobody has said out loud.", "why": "Open discussion reveals the obligations and debts that individual planning misses."},
+      {"t": "Not another solo money tool. A way to talk about it together.", "why": "People describe help with the family conversation as more useful than individual optimisation alone."},
+      {"t": "Put the family money conversation on the calendar.", "why": "The first practical step is making shared finances visible and discussable."}
+    ]
+  },
+  "brief": [
+    {
+      "n": "01",
+      "id": "s01",
+      "t": "Executive summary",
+      "d": "Message Found analysed 1,000 public conversations about financial freedom in India and identified ten recurring lived experiences. The dominant pattern is that income is not experienced as available: repayments, family obligations and unpredictable months claim it before any choice can be made. Messaging that opens by assuming a surplus is dismissed before the offer is read.",
+      "s": "Findings 01–10"
+    },
+    {
+      "n": "02",
+      "id": "s02",
+      "t": "Business context",
+      "d": "Demo Financial Services Company sells a flexible monthly investing plan into a market where category messaging assumes spare income and individual discipline. Reused from your project setup.",
+      "s": "Your company context"
+    },
+    {
+      "n": "03",
+      "id": "s03",
+      "t": "Research basis",
+      "d": "1,000 substantive public conversations, India, collected for this research. Ten recurring experiences, each supported by verbatim language and a canonical source. One planned conversation environment was unavailable, so coverage is described as limited.",
+      "s": "42 evidence records"
+    },
+    {
+      "n": "04",
+      "id": "s04",
+      "t": "Audience definition",
+      "d": "Salaried people aged 25–40 in urban India who are managing repayments alongside household responsibility, and who describe wanting control over the month rather than wealth at retirement.",
+      "s": "Your supplied audience"
+    },
+    {
+      "n": "05",
+      "id": "s05",
+      "t": "The audience problem",
+      "d": "People describe a gap between earning and having. Salary arrives and leaves on the same day. Financial progress is measured in whether next month needs a loan, not in a projected corpus.",
+      "s": "Findings 01, 02, 06"
+    },
+    {
+      "n": "06",
+      "id": "s06",
+      "t": "What people say, verbatim",
+      "d": "“My salary credit and my EMI debit are on the same day. I never actually see the money.” · “Everything I earn goes to running the house and my parents medicines.” · “Twenty percent of what? After rent and EMI there is no twenty percent.”",
+      "s": "Evidence X-5257c2ff, AI-B2C41D0A, AI-3C8D2110"
+    },
+    {
+      "n": "07",
+      "id": "s07",
+      "t": "Recurring tensions",
+      "d": "Income versus usable freedom. Personal goals versus family obligation. Future growth versus present security. Discipline framing versus genuine uncertainty.",
+      "s": "Findings 01, 02, 03, 05"
+    },
+    {
+      "n": "08",
+      "id": "s08",
+      "t": "Where current messaging misses",
+      "d": "Category language celebrates accumulation and assumes a predictable surplus. Both assumptions fail the audience’s stated reality, so the message is rejected at the first line.",
+      "s": "Messaging Gap analysis"
+    },
+    {
+      "n": "09",
+      "id": "s09",
+      "t": "Recommended messaging direction",
+      "d": "Open on the constrained month, not the distant corpus. Establish that we understand income is already committed, then present the plan as a way to recover choice within the month.",
+      "s": "Findings 01, 05, 06"
+    },
+    {
+      "n": "10",
+      "id": "s10",
+      "t": "Proof points to lead with",
+      "d": "Small absolute starting amounts rather than percentages. A named person with a comparable salary. Charges explained in one line. Progress visible within the first month.",
+      "s": "Findings 05, 06, 07, 08, 09"
+    },
+    {
+      "n": "11",
+      "id": "s11",
+      "t": "Language to use",
+      "d": "Room to breathe. Get your month back. Start with five hundred. What changes next month. Enough to be present.",
+      "s": "Findings 04, 06, 09"
+    },
+    {
+      "n": "12",
+      "id": "s12",
+      "t": "Language to avoid",
+      "d": "Wealth creation as an opener. Fixed percentages of salary. Unexplained terminology such as XIRR or expense ratio. Discipline framed as the missing ingredient.",
+      "s": "Findings 05, 08"
+    },
+    {
+      "n": "13",
+      "id": "s13",
+      "t": "Channel implications",
+      "d": "A named voice outperforms an institutional one, so creator-led and founder-led formats carry more weight than brand-authored assets. Long-form explanation is welcomed where jargon is removed.",
+      "s": "Finding 07"
+    },
+    {
+      "n": "14",
+      "id": "s14",
+      "t": "Risks and sensitivities",
+      "d": "Do not imply that inconsistency reflects a lack of discipline. Do not assume individual decision-making where household obligation is described. Avoid any implied guarantee of returns.",
+      "s": "Findings 02, 03, 09"
+    },
+    {
+      "n": "15",
+      "id": "s15",
+      "t": "Success metrics",
+      "d": "Not supplied. Add your own measures in the setup and they will appear here exactly as written — for example, “Qualified plan starts per month” or “Cost per completed onboarding”. We never invent a target.",
+      "s": "Your input"
+    },
+    {
+      "n": "16",
+      "id": "s16",
+      "t": "Recommended next actions",
+      "d": "Test the constrained-month opening against the current wealth-building hero. Rewrite the paid social carousel to drop the fixed percentage. Brief a creator with a comparable salary profile. Re-run this research after the campaign to check whether the language has shifted.",
+      "s": "Findings 01, 05, 07"
+    }
+  ]
+}

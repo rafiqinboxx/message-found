@@ -1,0 +1,62 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Generated research artifacts
+data/raw/*
+data/interim/*
+data/processed/*
+outputs/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!outputs/.gitkeep
+
+# Walking-skeleton local state
+var/
+*.sqlite
+*.sqlite3
+*.db
+
+# Private/generated review artifacts kept outside source control
+*.zip
+*.pdf
+Qualification QC.csv
+Medium NotebookLM comparison/
+review_artifacts/
+tmp/
+
+# Local/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Additional local state and generated artifacts
+*.sqlite*
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+*.tgz
+*.tar
+*.tar.gz
+*.enc
+*.pem
+*.key
+*.mov
+output/
+activity-report/
+node_modules/

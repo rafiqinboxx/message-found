@@ -1,0 +1,65 @@
+{
+  "benchmark_id": "final_four_provider_benchmark_REQUIRES_APPROVAL",
+  "topic": "__REQUIRES_PM_APPROVAL_NEW_TOPIC__",
+  "market": "__REQUIRES_PM_APPROVAL_TARGET_MARKET__",
+  "depth": 0,
+  "production_config_path": "config/production_funnel_test.json",
+  "benchmark_output_dir": "outputs/__REQUIRES_APPROVED_BENCHMARK_ID__",
+  "cost_purpose": "TEST",
+  "poll_interval_seconds": 1.0,
+  "blind_seed": "__REQUIRES_BENCHMARK_ADMIN_SEED__",
+  "arms": [
+    {
+      "arm_id": "openai_terra",
+      "enabled": true,
+      "provider_id": "openai",
+      "model_id": "gpt-5.6-terra",
+      "max_model_spend_usd": null,
+      "request_timeout_seconds": null,
+      "stall_timeout_seconds": null,
+      "operating_profile": null,
+      "pricing_per_million_tokens_usd": null,
+      "pricing_basis": null,
+      "fixture_profile": "openai_success"
+    },
+    {
+      "arm_id": "gemini_flash",
+      "enabled": true,
+      "provider_id": "google_gemini",
+      "model_id": "gemini-3.6-flash",
+      "max_model_spend_usd": null,
+      "request_timeout_seconds": null,
+      "stall_timeout_seconds": null,
+      "operating_profile": null,
+      "pricing_per_million_tokens_usd": null,
+      "pricing_basis": null,
+      "fixture_profile": "gemini_success"
+    },
+    {
+      "arm_id": "anthropic_sonnet",
+      "enabled": true,
+      "provider_id": "anthropic",
+      "model_id": "claude-sonnet-5",
+      "max_model_spend_usd": null,
+      "request_timeout_seconds": null,
+      "stall_timeout_seconds": null,
+      "operating_profile": null,
+      "pricing_per_million_tokens_usd": null,
+      "pricing_basis": null,
+      "fixture_profile": "anthropic_success"
+    },
+    {
+      "arm_id": "xai_grok",
+      "enabled": true,
+      "provider_id": "xai",
+      "model_id": "grok-4.6",
+      "max_model_spend_usd": null,
+      "request_timeout_seconds": null,
+      "stall_timeout_seconds": null,
+      "operating_profile": null,
+      "pricing_per_million_tokens_usd": null,
+      "pricing_basis": null,
+      "fixture_profile": "xai_success"
+    }
+  ]
+}

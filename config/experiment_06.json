@@ -1,0 +1,52 @@
+{
+  "experiment_id": "experiment_06",
+  "output_directory": "outputs/experiment_06",
+  "historical_shortlist": "outputs/experiment_04/video_richness_results.csv",
+  "historical_experiment5_log": "outputs/experiment_05/run_log.json",
+  "fixed_anchor_config": "config/experiment_06_fixed_anchors.json",
+  "resume_raw_comments": "outputs/experiment_06/probe_comments_raw.csv",
+  "research": {
+    "brand": "Amura Health",
+    "topic": "Weight management, obesity, and difficulty losing excess weight",
+    "objective": "Understand pains, barriers, frustrations, contradictions, failed attempts, behavioral difficulties, emotional consequences, social consequences, and lived frictions for marketers.",
+    "market": "India",
+    "accepted_language_forms": ["English", "Hinglish", "Romanized Indian languages", "Indic scripts", "imperfect language", "short comments"],
+    "identity_inference_prohibition": "Do not infer nationality from language, name, appearance, or style.",
+    "excluded_problem": "Underweight or inability to gain weight is a different problem and is excluded."
+  },
+  "openai": {
+    "model": "gpt-5.6-terra",
+    "reasoning_effort": "none",
+    "text_verbosity": "low",
+    "maximum_retries": 2,
+    "request_timeout_seconds": 120,
+    "pricing_per_million_tokens_usd": {"input": 2.0, "cached_input": 0.2, "output": 12.0},
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.6-terra",
+    "structured_output_source": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "total_spend_limit_usd": 1.5,
+    "continuation_total_spend_limit_usd": 1.8,
+    "checkpointed_recovery_total_spend_limit_usd": 2.75,
+    "checkpointed_recovery_existing_spend_usd": 1.687186,
+    "checkpointed_recovery_repair_reserve_items": 5,
+    "strategy_maximum_output_tokens": 6000,
+    "evaluation_batch_size": 25,
+    "evaluation_maximum_output_tokens": 9000,
+    "qualification_batch_size": 25,
+    "qualification_maximum_output_tokens": 9000
+  },
+  "youtube": {
+    "region_code": "IN",
+    "order": "relevance",
+    "safe_search": "moderate",
+    "max_results_per_search": 50,
+    "maximum_retries": 3,
+    "comment_order": "relevance",
+    "comment_text_format": "plainText",
+    "comments_per_video": 20
+  },
+  "selection": {
+    "high_potential_target": 32,
+    "low_potential_control_target": 8,
+    "maximum_per_channel": 2
+  }
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audience-intelligence-validation"
+version = "0.1.0"
+description = "Local validation harness for PM-configured YouTube research discovery"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "requests>=2.31,<3",
+  "urllib3>=1.26,<2; platform_system == 'Darwin'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pypdf>=5,<7"]
+audit = ["openpyxl>=3.1,<4"]
+
+[project.scripts]
+audience-discovery = "audience_intelligence.cli:main"
+audience-production = "audience_intelligence.production.cli:main"
+audience-benchmark = "audience_intelligence.benchmark.cli:main"
+audience-x-diagnostic = "audience_intelligence.x_diagnostic.cli:main"
+audience-app = "audience_intelligence.app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

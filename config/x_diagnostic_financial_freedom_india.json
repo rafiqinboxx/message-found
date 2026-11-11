@@ -1,0 +1,86 @@
+{
+  "diagnostic_id": "x_financial_freedom_india_01",
+  "company_name": "Demo Financial Services Company",
+  "sector_context": "Financial services",
+  "topic": "Financial Freedom",
+  "target_market": "India",
+  "output_dir": "outputs/x_financial_freedom_india_01",
+  "lookback_days": 365,
+  "target_substantive_units": 180,
+  "anchor_results_per_query": 10,
+  "direct_reply_results_per_query": 10,
+  "quote_results_per_query": 10,
+  "anchors_per_concept": 5,
+  "conversation_results_per_query": 10,
+  "pagination_pages_by_role": {
+    "TOPICAL_ANCHOR": 2,
+    "DIRECT_REPLY_SUPPLEMENT": 1,
+    "QUOTE_CONTRIBUTION": 1,
+    "ANCHOR_CONVERSATION_EXPANSION": 2
+  },
+  "pagination_posts_by_role": {
+    "TOPICAL_ANCHOR": 20,
+    "DIRECT_REPLY_SUPPLEMENT": 10,
+    "QUOTE_CONTRIBUTION": 10,
+    "ANCHOR_CONVERSATION_EXPANSION": 20
+  },
+  "max_context_reads": 180,
+  "max_units_per_conversation": 12,
+  "non_primary_review_sample": 20,
+  "review_seed": "X-FF-India-01-2026",
+  "classifier_batch_size": 25,
+  "max_total_spend_usd": 5.0,
+  "classifier": {
+    "provider": "google_gemini",
+    "model": "gemini-3.6-flash",
+    "operating_profile": {
+      "profile_id": "x_diagnostic_gemini_medium",
+      "parameters": {
+        "thinking_config": {
+          "thinkingLevel": "medium"
+        }
+      }
+    },
+    "maximum_retries": 2,
+    "request_timeout_seconds": 180,
+    "max_model_spend_usd": 2.0,
+    "pricing_per_million_tokens_usd": {
+      "input": 0.75,
+      "cached_input": 0.075,
+      "output": 3.75
+    },
+    "pricing_basis": "Existing approved repository Gemini 3.6 Flash benchmark basis; verify before live diagnostic"
+  },
+  "concepts": [
+    {
+      "concept_id": "FF01_INDEPENDENCE",
+      "label": "Financial independence and early retirement",
+      "base_query": "(\"financial freedom\" OR \"financial independence\" OR \"early retirement\" OR \"FIRE journey\") (India OR Indian OR INR OR rupee OR rupees OR lakh OR lac OR crore OR PPF OR EPF OR NPS)"
+    },
+    {
+      "concept_id": "FF02_COST_OF_LIVING",
+      "label": "Income, expenses and cost-of-living pressure",
+      "base_query": "(salary OR paycheck OR income) (rent OR inflation OR expenses OR \"cost of living\" OR savings) (India OR Indian OR INR OR rupee OR rupees OR lakh OR lac OR crore OR EMI OR EPF)"
+    },
+    {
+      "concept_id": "FF03_DEBT_EMI",
+      "label": "Debt, loans and EMI burden",
+      "base_query": "(debt OR loan OR EMI OR mortgage OR repayment) (India OR Indian OR INR OR rupee OR rupees OR lakh OR lac OR crore OR CIBIL)"
+    },
+    {
+      "concept_id": "FF04_FAMILY_OBLIGATIONS",
+      "label": "Family obligations and money conflict",
+      "base_query": "(parents OR family OR children OR dependent OR wedding) (money OR salary OR savings OR debt OR expense) (India OR Indian OR INR OR rupee OR rupees OR lakh OR lac OR crore)"
+    },
+    {
+      "concept_id": "FF05_WORK_ESCAPE",
+      "label": "Work, burnout and desire for autonomy",
+      "base_query": "(job OR work OR corporate OR career OR burnout OR \"side hustle\") (\"financial freedom\" OR money OR salary OR savings OR retirement) (India OR Indian OR INR OR rupee OR lakh OR lac OR crore OR EPF)"
+    },
+    {
+      "concept_id": "FF06_SAVING_INVESTING",
+      "label": "Saving, investing, risk and regret",
+      "base_query": "(SIP OR PPF OR EPF OR NPS OR \"mutual funds\" OR stocks OR savings OR investment OR portfolio) (India OR Indian OR INR OR rupee OR rupees OR lakh OR lac OR crore)"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "experiment_id": "experiment_07",
+  "output_directory": "outputs/experiment_07",
+  "experiment6_directory": "outputs/experiment_06",
+  "selected_video_ids": [
+    "ZnP49DWvWFY",
+    "LUrrN6cEBRQ",
+    "pVA4qlx7rls",
+    "doRSdMuxirs",
+    "digpucxFbMo",
+    "-UqOkg4NBd4",
+    "RFFcfX1yVug"
+  ],
+  "youtube": {
+    "resource": "YouTube Data API v3 commentThreads.list",
+    "order": "relevance",
+    "text_format": "plainText",
+    "page_size": 100,
+    "maximum_per_video": 100,
+    "top_level_only": true,
+    "replies_retrieved": false,
+    "timeout_seconds": 30,
+    "maximum_retries": 3,
+    "quota_units_per_request": 1
+  },
+  "openai": {
+    "model": "gpt-5.6-terra",
+    "reasoning_effort": "none",
+    "text_verbosity": "low",
+    "batch_size": 25,
+    "maximum_output_tokens": 9000,
+    "maximum_retries": 2,
+    "request_timeout_seconds": 120,
+    "spend_limit_usd": 1.5,
+    "repair_reserve_items": 5,
+    "pricing_per_million_tokens_usd": {
+      "input": 2.0,
+      "cached_input": 0.2,
+      "output": 12.0
+    },
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.6-terra"
+  },
+  "productivity_thresholds": {
+    "strong_min_new_primary_count": 5,
+    "strong_min_new_primary_rate": 0.1,
+    "moderate_min_new_primary_count": 2,
+    "moderate_min_new_primary_rate": 0.043478260869565216,
+    "moderate_rate_basis": "Experiment 6 AI_LOW_POTENTIAL_CONTROL PRIMARY rate"
+  },
+  "final_validation_thresholds": {
+    "minimum_new_primary_comments": 25,
+    "minimum_final_corpus_growth_rate": 0.2,
+    "minimum_productive_sources": 5,
+    "minimum_new_primary_source_videos": 4
+  },
+  "research_objective": "Understand pains, barriers, frustrations, contradictions, failed attempts, behavioral difficulties, emotional consequences, social consequences, and lived frictions for marketers."
+}

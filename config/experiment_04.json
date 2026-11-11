@@ -1,0 +1,44 @@
+{
+  "experiment_id": "experiment-04-ai-comment-qualification-and-shallow-probe",
+  "human_qc_file": "Qualification QC.csv",
+  "source_candidates": "outputs/experiment_02b/filtered_ranked_candidates.csv",
+  "experiment3_selected_videos": "outputs/experiment_03/selected_videos.csv",
+  "experiment3_raw_comments": "outputs/experiment_03/raw_comments.csv",
+  "output_directory": "outputs/experiment_04",
+  "classifier": {
+    "model": "gpt-5.6-luna",
+    "reasoning_effort": "none",
+    "text_verbosity": "low",
+    "batch_size": 25,
+    "maximum_retries": 3,
+    "request_timeout_seconds": 90,
+    "maximum_output_tokens": 5000,
+    "spend_limit_usd": 0.5,
+    "pricing_per_million_tokens_usd": {
+      "input": 0.2,
+      "cached_input": 0.02,
+      "output": 1.2
+    },
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+    "structured_output_source": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  },
+  "calibration_gate": {
+    "minimum_personal_agreement": 0.78,
+    "minimum_human_yes_recall": 0.6,
+    "maximum_human_no_ai_yes_rate": 0.25,
+    "maximum_invalid_useful_dependency_count": 0
+  },
+  "pm_review_case_limit": 100,
+  "probe": {
+    "video_count": 60,
+    "experiment3_video_count": 24,
+    "maximum_videos_per_channel": 2,
+    "target_per_content_type": 15,
+    "preferred_existing_comment_count": 20,
+    "api_order": "relevance",
+    "text_format": "plainText",
+    "maximum_top_level_comments_per_video": 20,
+    "request_timeout_seconds": 30,
+    "maximum_retries": 3
+  }
+}

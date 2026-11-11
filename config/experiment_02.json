@@ -1,0 +1,103 @@
+{
+  "experiment_id": "experiment-02-weight-loss-india-recent-substantial",
+  "brief": {
+    "brand": "Amura Health",
+    "topic": "Weight loss / obesity",
+    "objective": "Discover recent, India-relevant, substantial videos about lived weight-loss and obesity experiences that are likely to contain useful audience conversations",
+    "geography": "India",
+    "video_language_policy": "No hard spoken-language filter; English audience comments will be evaluated in a later experiment",
+    "source": "YouTube"
+  },
+  "core_search_angles_file": "search_angles_weight_loss.json",
+  "search": {
+    "region_code": "IN",
+    "order": "relevance",
+    "safe_search": "moderate",
+    "max_results_per_search": 50,
+    "max_retries": 3,
+    "primary_window": {
+      "label": "primary_last_12_months",
+      "published_after": "2025-08-15T00:00:00Z",
+      "published_before": "2026-08-16T00:00:00Z"
+    },
+    "backfill_window": {
+      "label": "backfill_13_to_24_months",
+      "published_after": "2024-08-15T00:00:00Z",
+      "published_before": "2025-08-15T00:00:00Z"
+    },
+    "core_duration_filters": [
+      "medium",
+      "long"
+    ],
+    "supplementary_duration_filter": "long",
+    "supplementary_searches": [
+      {
+        "query_id": "supplementary-01-weight-loss-podcast",
+        "name": "Indian weight-loss podcasts",
+        "query": "Indian weight loss podcast"
+      },
+      {
+        "query_id": "supplementary-02-obesity-podcast",
+        "name": "Indian obesity podcasts",
+        "query": "obesity podcast India"
+      },
+      {
+        "query_id": "supplementary-03-weight-loss-interview",
+        "name": "Indian weight-loss interviews",
+        "query": "Indian weight loss interview personal experience"
+      },
+      {
+        "query_id": "supplementary-04-personal-journey",
+        "name": "Indian personal weight-loss journeys",
+        "query": "personal weight loss journey India long form"
+      },
+      {
+        "query_id": "supplementary-05-transformation-story",
+        "name": "Indian weight-loss transformation stories",
+        "query": "Indian weight loss transformation story"
+      },
+      {
+        "query_id": "supplementary-06-struggle-discussion",
+        "name": "Indian long-form weight-struggle discussions",
+        "query": "struggling with weight India long form discussion"
+      }
+    ],
+    "backfill_trigger": {
+      "minimum_eligible_primary_candidates": 180,
+      "minimum_explicit_india_primary_candidates": 60,
+      "backfill_scope": "core angles only"
+    }
+  },
+  "eligibility": {
+    "minimum_duration_seconds": 300,
+    "preferred_duration_seconds": 480,
+    "require_positive_comment_count": true,
+    "specialized_topic_exclusions": [
+      "bariatric surgery",
+      "gastric bypass",
+      "sleeve gastrectomy",
+      "loose skin surgery",
+      "post chemotherapy weight gain",
+      "post-chemotherapy weight gain",
+      "chemo weight gain"
+    ]
+  },
+  "ranking": {
+    "score_maximum": 100,
+    "component_maximums": {
+      "india_relevance": 25,
+      "recency": 20,
+      "video_depth_and_format": 20,
+      "comment_activity": 15,
+      "creator_reach": 10,
+      "research_relevance": 10
+    },
+    "as_of": "2026-08-15T00:00:00Z"
+  },
+  "review": {
+    "sample_size": 60,
+    "random_seed": 20260815,
+    "maximum_videos_per_channel_before_relaxation": 2,
+    "description_preview_characters": 280
+  }
+}

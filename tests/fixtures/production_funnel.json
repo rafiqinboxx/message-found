@@ -1,0 +1,142 @@
+{
+  "interpretation": {
+    "status": "PROCEED",
+    "interpreted_topic": "day-to-day lived experience of managing Type 2 diabetes",
+    "ambiguity_reason": "",
+    "clarification_question": ""
+  },
+  "search_families": [
+    {"family_id": "F01", "concept": "daily management", "query": "type 2 diabetes daily life India", "source_format_intent": "lived discussion"},
+    {"family_id": "F02", "concept": "family food conflict", "query": "diabetes family food habits India", "source_format_intent": "patient conversation"},
+    {"family_id": "F03", "concept": "doctor podcast", "query": "Indian doctor podcast diabetes management", "source_format_intent": "doctor podcast"},
+    {"family_id": "F04", "concept": "glucose frustration", "query": "blood sugar not controlled experience India", "source_format_intent": "lived Q&A"},
+    {"family_id": "F05", "concept": "work routine", "query": "working with diabetes routine India", "source_format_intent": "personal discussion"},
+    {"family_id": "F06", "concept": "festival eating", "query": "diabetes festival food India experience", "source_format_intent": "social conversation"},
+    {"family_id": "F07", "concept": "medication burden", "query": "diabetes medicine routine patient India", "source_format_intent": "patient interview"},
+    {"family_id": "F08", "concept": "travel friction", "query": "travel with type 2 diabetes India", "source_format_intent": "personal journey"},
+    {"family_id": "F09", "concept": "long form interview", "query": "type 2 diabetes patient interview India", "source_format_intent": "long-form interview"},
+    {"family_id": "F10", "concept": "cravings", "query": "diabetes cravings Indian food discussion", "source_format_intent": "discussion"},
+    {"family_id": "F11", "concept": "testing anxiety", "query": "blood sugar reading anxiety India", "source_format_intent": "lived discussion"},
+    {"family_id": "F12", "concept": "conflicting advice", "query": "confused diabetes diet advice India", "source_format_intent": "long-form Q&A"}
+  ],
+  "videos": [
+    {
+      "video_id": "v_big", "channel_id": "ch_big", "channel_name": "Large Health Channel",
+      "title": "Reverse Diabetes Fast", "description": "General diabetes advice.",
+      "view_count": 2000000, "comment_count": 50000, "duration_seconds": 900,
+      "publish_date": "2026-05-01", "search_family_ids": ["F01"]
+    },
+    {
+      "video_id": "v_podcast", "channel_id": "ch_podcast", "channel_name": "India Health Conversations",
+      "title": "Families Talk About Living With High Sugar", "description": "Patients discuss daily food and family conflict with an Indian doctor.",
+      "view_count": 30000, "comment_count": 400, "duration_seconds": 3600,
+      "publish_date": "2026-04-01", "search_family_ids": ["F02", "F03"]
+    },
+    {
+      "video_id": "v_small", "channel_id": "ch_small", "channel_name": "Patient Voices",
+      "title": "My Type 2 Diabetes Routine", "description": "A personal management conversation.",
+      "view_count": 8000, "comment_count": 80, "duration_seconds": 1200,
+      "publish_date": "2026-03-01", "search_family_ids": ["F05"]
+    },
+    {
+      "video_id": "v_sparse", "channel_id": "ch_sparse", "channel_name": "Niche Diabetes Group",
+      "title": "Managing Diabetes While Travelling", "description": "A small India-focused discussion.",
+      "view_count": 1200, "comment_count": 12, "duration_seconds": 700,
+      "publish_date": "2026-02-01", "search_family_ids": ["F08"]
+    },
+    {
+      "video_id": "v_disabled", "channel_id": "ch_disabled", "channel_name": "Disabled Comments",
+      "title": "Diabetes Patient Stories", "description": "Relevant but comments are disabled.",
+      "view_count": 500000, "comment_count": 100, "duration_seconds": 1800,
+      "publish_date": "2026-01-01", "search_family_ids": ["F09"]
+    },
+    {
+      "video_id": "v_zero", "channel_id": "ch_zero", "channel_name": "No Conversation",
+      "title": "Diabetes Interview", "description": "Relevant metadata but no public comments.",
+      "view_count": 900000, "comment_count": 0, "duration_seconds": 1800,
+      "publish_date": "2026-01-02", "search_family_ids": ["F09"]
+    },
+    {
+      "video_id": "v_semantic", "channel_id": "ch_semantic", "channel_name": "Chip Education India",
+      "title": "Why Indian VLSI Graduates Struggle in Chip Design Jobs", "description": "Practical lab and college training gaps.",
+      "view_count": 15000, "comment_count": 40, "duration_seconds": 1500,
+      "publish_date": "2026-05-02", "search_family_ids": ["F12"]
+    }
+  ],
+  "source_assessments": {
+    "v_big": {"relevance": "RELEVANT", "reason_short": "Substantively concerns Type 2 diabetes management."},
+    "v_podcast": {"relevance": "RELEVANT", "reason_short": "Patient and family diabetes-management conversation."},
+    "v_small": {"relevance": "RELEVANT", "reason_short": "Personal Type 2 management routine."},
+    "v_sparse": {"relevance": "RELEVANT", "reason_short": "Travel friction in diabetes management."},
+    "v_disabled": {"relevance": "RELEVANT", "reason_short": "Patient diabetes stories."},
+    "v_zero": {"relevance": "RELEVANT", "reason_short": "Relevant interview with no conversation."},
+    "v_semantic": {"relevance": "ADJACENT", "reason_short": "Semantic fixture demonstrates concept matching without exact keywords for a different topic."}
+  },
+  "inaccessible_video_ids": ["v_disabled"],
+  "comment_pages": {
+    "v_big": [
+      [
+        {"comment_id": "b1", "comment_text": "Great video sir", "published_at": "2026-06-01", "like_count": 3},
+        {"comment_id": "b2", "comment_text": "What food is good for diabetes?", "published_at": "2026-06-01", "like_count": 1},
+        {"comment_id": "b3", "comment_text": "🔥🔥🔥", "published_at": "2026-06-01", "like_count": 0},
+        {"comment_id": "b4", "comment_text": "https://spam.example", "published_at": "2026-06-01", "like_count": 0},
+        {"comment_id": "b5", "comment_text": "I will try this", "published_at": "2026-06-01", "like_count": 0},
+        {"comment_id": "b6", "comment_text": "Diet plan please", "published_at": "2026-06-01", "like_count": 0},
+        {"comment_id": "b8", "comment_text": "Diet plan please", "published_at": "2026-06-01", "like_count": 0},
+        {"comment_id": "b10", "comment_text": "subscribe my channel", "published_at": "2026-06-01", "like_count": 0}
+      ],
+      [
+        {"comment_id": "b7", "comment_text": "Thank you doctor", "published_at": "2026-06-02", "like_count": 0},
+        {"comment_id": "b8", "comment_text": "Diet plan please", "published_at": "2026-06-02", "like_count": 0},
+        {"comment_id": "b9", "comment_text": "Very informative", "published_at": "2026-06-02", "like_count": 0},
+        {"comment_id": "b10", "comment_text": "subscribe my channel", "published_at": "2026-06-02", "like_count": 0}
+      ]
+    ],
+    "v_podcast": [
+      [
+        {"comment_id": "p1", "comment_text": "My mother has eaten rice and roti since childhood and she thinks I'm the villain now when I don't allow her to eat it.", "published_at": "2026-06-03", "like_count": 12},
+        {"comment_id": "p2", "comment_text": "Ghar mein sab mithai khate hain, mera sugar high hota hai phir bhi control nahi hota.", "published_at": "2026-06-03", "like_count": 5},
+        {"comment_id": "p3", "comment_text": "என் குடும்பத்துடன் வேறு உணவு சாப்பிடுவது மிகவும் கஷ்டம்", "published_at": "2026-06-03", "like_count": 2},
+        {"comment_id": "p4", "comment_text": "I'm scared.", "published_at": "2026-06-03", "like_count": 1},
+        {"comment_id": "p5", "comment_text": "Should I stop eating rice?", "published_at": "2026-06-03", "like_count": 0},
+        {"comment_id": "p6", "comment_text": "My family doesn't understand.", "published_at": "2026-06-03", "like_count": 3}
+      ]
+    ],
+    "v_small": [
+      [
+        {"comment_id": "s1", "comment_text": "I started walking every day last month.", "published_at": "2026-06-04", "like_count": 1},
+        {"comment_id": "s2", "comment_text": "I stopped sweets and walk every evening but my sugar is still high.", "published_at": "2026-06-04", "like_count": 8},
+        {"comment_id": "s3", "comment_text": "काम के कारण दवा समय पर लेना मुश्किल होता है", "published_at": "2026-06-04", "like_count": 4},
+        {"comment_id": "s4", "comment_text": "Useful information", "published_at": "2026-06-04", "like_count": 0}
+      ]
+    ],
+    "v_sparse": [
+      [
+        {"comment_id": "t1", "comment_text": "Every work trip ruins my meal and medicine routine.", "published_at": "2026-06-05", "like_count": 2},
+        {"comment_id": "t2", "comment_text": "Thanks", "published_at": "2026-06-05", "like_count": 0},
+        {"comment_id": "t3", "comment_text": "I keep checking my reading because I panic when it rises.", "published_at": "2026-06-05", "like_count": 6}
+      ]
+    ]
+  },
+  "comment_analyses": {
+    "b1": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Generic praise."},
+    "b2": {"relevance": "SECONDARY", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Prospective question without lived experience."},
+    "b5": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Future intention only."},
+    "b6": {"relevance": "LOW", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Generic request."},
+    "b7": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Generic thanks."},
+    "b9": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Generic reaction."},
+    "p1": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "HIGH", "language": "English", "reason_short": "Specific family food conflict."},
+    "p2": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "MEDIUM", "language": "Hinglish", "reason_short": "Family sweets and uncontrolled sugar."},
+    "p3": {"relevance": "PRIMARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "MEDIUM", "language": "Tamil", "reason_short": "Difficulty eating differently from family."},
+    "p4": {"relevance": "PRIMARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Short but genuine fear in topic context."},
+    "p5": {"relevance": "SECONDARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Prospective question without lived experience."},
+    "p6": {"relevance": "PRIMARY", "evidence_basis": "CONTEXT_SUPPORTED", "richness": "LOW", "language": "English", "reason_short": "Short family misunderstanding."},
+    "s1": {"relevance": "SECONDARY", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Personal attempt without friction."},
+    "s2": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "HIGH", "language": "English", "reason_short": "Effort-result contradiction."},
+    "s3": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "MEDIUM", "language": "Hindi", "reason_short": "Work disrupts medication timing."},
+    "s4": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Generic reaction."},
+    "t1": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "HIGH", "language": "English", "reason_short": "Work travel disrupts routine."},
+    "t2": {"relevance": "LOW", "evidence_basis": "DIRECT", "richness": "LOW", "language": "English", "reason_short": "Generic thanks."},
+    "t3": {"relevance": "PRIMARY", "evidence_basis": "DIRECT", "richness": "HIGH", "language": "English", "reason_short": "Repeated checking driven by panic."}
+  }
+}

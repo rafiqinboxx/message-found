@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "experiment_id": "handoff-01-weight-loss-india-en-youtube",
+  "generated_by": "PM team",
+  "generated_at": null,
+  "notes": "PM-approved Experiment 1 search angles. The existing Handoff 01 schema supports one executable query per angle, so each first query is executable and each second query is preserved unchanged as alternate_query.",
+  "search_families": [
+    {
+      "family_id": "angle-01",
+      "angle_number": 1,
+      "name": "General difficulty losing weight",
+      "category": "PM-approved search angle",
+      "angle": "General difficulty losing weight",
+      "rationale": "PM-approved research angle.",
+      "query": "difficulty losing weight India",
+      "alternate_query": "why weight loss is difficult India"
+    },
+    {
+      "family_id": "angle-02",
+      "angle_number": 2,
+      "name": "Personal weight-loss journeys",
+      "category": "PM-approved search angle",
+      "angle": "Personal weight-loss journeys",
+      "rationale": "PM-approved research angle.",
+      "query": "weight loss journey India personal story",
+      "alternate_query": "my weight loss experience India"
+    },
+    {
+      "family_id": "angle-03",
+      "angle_number": 3,
+      "name": "Repeated failed weight-loss attempts",
+      "category": "PM-approved search angle",
+      "angle": "Repeated failed weight-loss attempts",
+      "rationale": "PM-approved research angle.",
+      "query": "failed weight loss attempts India",
+      "alternate_query": "weight loss journey failed India"
+    },
+    {
+      "family_id": "angle-04",
+      "angle_number": 4,
+      "name": "Dieting struggles",
+      "category": "PM-approved search angle",
+      "angle": "Dieting struggles",
+      "rationale": "PM-approved research angle.",
+      "query": "diet struggle weight loss India",
+      "alternate_query": "dieting experience weight loss India"
+    },
+    {
+      "family_id": "angle-05",
+      "angle_number": 5,
+      "name": "Weight regain after losing weight",
+      "category": "PM-approved search angle",
+      "angle": "Weight regain after losing weight",
+      "rationale": "PM-approved research angle.",
+      "query": "weight regain after weight loss India",
+      "alternate_query": "gaining weight back after diet India"
+    },
+    {
+      "family_id": "angle-06",
+      "angle_number": 6,
+      "name": "Weight-loss plateau",
+      "category": "PM-approved search angle",
+      "angle": "Weight-loss plateau",
+      "rationale": "PM-approved research angle.",
+      "query": "weight loss plateau India experience",
+      "alternate_query": "stuck weight loss journey India"
+    },
+    {
+      "family_id": "angle-07",
+      "angle_number": 7,
+      "name": "Exercise but difficulty losing weight",
+      "category": "PM-approved search angle",
+      "angle": "Exercise but difficulty losing weight",
+      "rationale": "PM-approved research angle.",
+      "query": "exercise but not losing weight India",
+      "alternate_query": "gym weight loss struggle India"
+    },
+    {
+      "family_id": "angle-08",
+      "angle_number": 8,
+      "name": "Food cravings and emotional eating",
+      "category": "PM-approved search angle",
+      "angle": "Food cravings and emotional eating",
+      "rationale": "PM-approved research angle.",
+      "query": "food cravings weight loss struggle India",
+      "alternate_query": "emotional eating weight loss India"
+    },
+    {
+      "family_id": "angle-09",
+      "angle_number": 9,
+      "name": "Stress, work and weight",
+      "category": "PM-approved search angle",
+      "angle": "Stress, work and weight",
+      "rationale": "PM-approved research angle.",
+      "query": "stress weight gain weight loss India",
+      "alternate_query": "work stress weight loss struggle India"
+    },
+    {
+      "family_id": "angle-10",
+      "angle_number": 10,
+      "name": "Social and family food environment",
+      "category": "PM-approved search angle",
+      "angle": "Social and family food environment",
+      "rationale": "PM-approved research angle.",
+      "query": "family food weight loss struggle India",
+      "alternate_query": "social eating weight loss India"
+    },
+    {
+      "family_id": "angle-11",
+      "angle_number": 11,
+      "name": "Post-pregnancy weight struggle",
+      "category": "PM-approved search angle",
+      "angle": "Post-pregnancy weight struggle",
+      "rationale": "PM-approved research angle.",
+      "query": "postpartum weight loss struggle India",
+      "alternate_query": "after pregnancy weight loss journey India"
+    },
+    {
+      "family_id": "angle-12",
+      "angle_number": 12,
+      "name": "PCOS and weight-loss struggle",
+      "category": "PM-approved search angle",
+      "angle": "PCOS and weight-loss struggle",
+      "rationale": "PM-approved research angle.",
+      "query": "PCOS weight loss struggle India",
+      "alternate_query": "PCOS weight loss journey India"
+    },
+    {
+      "family_id": "angle-13",
+      "angle_number": 13,
+      "name": "Thyroid and weight-loss struggle",
+      "category": "PM-approved search angle",
+      "angle": "Thyroid and weight-loss struggle",
+      "rationale": "PM-approved research angle.",
+      "query": "thyroid weight loss struggle India",
+      "alternate_query": "hypothyroid weight loss journey India"
+    },
+    {
+      "family_id": "angle-14",
+      "angle_number": 14,
+      "name": "Midlife / menopause weight struggle",
+      "category": "PM-approved search angle",
+      "angle": "Midlife / menopause weight struggle",
+      "rationale": "PM-approved research angle.",
+      "query": "menopause weight loss struggle India",
+      "alternate_query": "weight loss after 40 India experience"
+    },
+    {
+      "family_id": "angle-15",
+      "angle_number": 15,
+      "name": "Obesity affecting everyday life",
+      "category": "PM-approved search angle",
+      "angle": "Obesity affecting everyday life",
+      "rationale": "PM-approved research angle.",
+      "query": "obesity personal experience India",
+      "alternate_query": "living with obesity India story"
+    },
+    {
+      "family_id": "angle-16",
+      "angle_number": 16,
+      "name": "Emotional impact / confidence",
+      "category": "PM-approved search angle",
+      "angle": "Emotional impact / confidence",
+      "rationale": "PM-approved research angle.",
+      "query": "weight struggle confidence India",
+      "alternate_query": "obesity self esteem India experience"
+    },
+    {
+      "family_id": "angle-17",
+      "angle_number": 17,
+      "name": "Seeking professional help",
+      "category": "PM-approved search angle",
+      "angle": "Seeking professional help",
+      "rationale": "PM-approved research angle.",
+      "query": "weight loss doctor experience India",
+      "alternate_query": "obesity treatment journey India"
+    },
+    {
+      "family_id": "angle-18",
+      "angle_number": 18,
+      "name": "Long-term weight management experience",
+      "category": "PM-approved search angle",
+      "angle": "Long-term weight management experience",
+      "rationale": "PM-approved research angle.",
+      "query": "maintaining weight loss India experience",
+      "alternate_query": "long term weight loss journey India"
+    }
+  ]
+}

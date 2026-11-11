@@ -1,0 +1,13 @@
+{
+  "experiment_id": "experiment-02b-weight-loss-relevance-gate",
+  "source_ranked_candidates": "outputs/experiment_02/ranked_candidates.csv",
+  "expected_source_candidate_count": 986,
+  "output_directory": "outputs/experiment_02b",
+  "gate_version": "experiment-02b-deterministic-v1",
+  "description_lead_characters": 1600,
+  "review": {
+    "sample_size": 60,
+    "maximum_videos_per_channel_before_relaxation": 2,
+    "description_preview_characters": 280
+  }
+}

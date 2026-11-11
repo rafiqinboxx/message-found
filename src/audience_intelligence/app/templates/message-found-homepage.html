@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Message Found — audience research for marketers</title>
+<meta name="description" content="Message Found uses AI to uncover recurring experiences, frustrations and natural language across real public conversations, helping marketers turn audience insight into clearer brand messaging.">
+<link rel="icon" type="image/svg+xml" sizes="32x32" href="/static/message-found/message-found-favicon-32.svg">
+<link rel="icon" type="image/svg+xml" sizes="16x16" href="/static/message-found/message-found-favicon-16.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/static/message-found/message-found-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/static/message-found/message-found-favicon-16.png">
+<link rel="canonical" href="{{ORIGIN}}/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0B1F2A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Message Found">
+<meta property="og:title" content="Their language. Your next message.">
+<meta property="og:description" content="Use AI to uncover recurring experiences and everyday language in public conversations and shape clearer brand messaging.">
+<meta property="og:url" content="{{ORIGIN}}/">
+<meta property="og:image" content="{{ORIGIN}}/static/message-found/message-found-share-minimal-final.png?v=9d4b9b08">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Message Found">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Their language. Your next message.">
+<meta name="twitter:description" content="Use AI to uncover recurring experiences and everyday language in public conversations and shape clearer brand messaging.">
+<meta name="twitter:image" content="{{ORIGIN}}/static/message-found/message-found-share-minimal-final.png?v=9d4b9b08">
+<link rel="stylesheet" href="/static/fonts/instrument-sans.css">
+<style>
+:root{
+  --ink:#0B1F2A; --body:#3F535C; --muted:#5A6C74; --paper:#EDF1F3; --surface:#FFFFFF;
+  --surface-tint:#FBFCFC; --teal:#1F5F5B; --teal-rev:#4FA79C; --frag:#B6C4CB;
+  --hairline:#DCE4E7; --error:#A32C1F; --cmp-ours:#E4EBF3; --cmp-point:#FAFBFC;
+  --font:'Instrument Sans',system-ui,-apple-system,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink); font-family:var(--font);
+  -webkit-font-smoothing:antialiased;
+  container-type:inline-size; container-name:page;
+}
+img{max-width:100%}
+a{color:var(--teal); text-decoration:none}
+a:hover{color:var(--ink)}
+button{font-family:inherit; cursor:pointer}
+input{font-family:inherit}
+:focus-visible{outline:2.5px solid var(--teal); outline-offset:2px; border-radius:3px}
+.mf-sr{position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+.mf-wrap{max-width:1440px; margin:0 auto; padding-left:clamp(20px,5cqw,100px); padding-right:clamp(20px,5cqw,100px)}
+.mf-sec{padding-top:clamp(52px,7cqw,100px); padding-bottom:clamp(52px,7cqw,100px)}
+.mf-eyebrow{font-size:clamp(10px,1.2cqw,12px); font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--teal); margin-bottom:16px}
+.mf-h2{margin:0; font-size:clamp(28px,3.2cqw,40px); line-height:1.14; letter-spacing:-.024em; font-weight:600; text-wrap:balance}
+.mf-lead{font-size:clamp(16px,1.6cqw,19px); line-height:1.6; color:var(--body); text-wrap:pretty}
+
+/* header */
+.mf-header{height:77px; background:var(--paper); border-bottom:none}
+.mf-header-in{height:76px; display:flex; align-items:center; justify-content:space-between}
+.mf-brand{display:flex; align-items:center; gap:10px}
+.mf-brand svg{flex:none}
+.mf-brand-name{font-size:clamp(15px,1.7cqw,17px); font-weight:600; letter-spacing:-.02em; color:var(--ink)}
+.mf-header .mf-brand{gap:11px; min-height:44px}
+.mf-header .mf-brand svg{width:37.4px; height:37.4px}
+.mf-header .mf-brand .mf-brand-name{font-size:19.8px; letter-spacing:-.022em}
+.mf-header-in{gap:24px}
+.mf-navlink{font-size:16px; font-weight:600; color:var(--ink); min-height:44px; min-width:44px; display:flex; align-items:center; justify-content:center; padding:0 12px; margin-right:-12px; border-radius:6px}
+.mf-navlink:hover{color:var(--teal); background:rgba(31,95,91,.07)}
+.mf-navlink:active{background:rgba(31,95,91,.13)}
+
+/* buttons */
+.mf-btn{border:none; border-radius:6px; font-size:16px; font-weight:600; min-height:52px; padding:17px 30px; transition:background .15s ease,color .15s ease}
+.mf-btn-primary{background:var(--ink); color:#fff}
+.mf-btn-primary:hover{background:var(--teal)}
+.mf-btn-primary:active{background:#164845}
+.mf-btn-invert{background:#fff; color:var(--ink)}
+.mf-btn-invert:hover{background:#C9E6E1}
+.mf-btn-invert:active{background:#AFD9D2}
+
+/* hero */
+.mf-hero{background:var(--paper)}
+.mf-hero .mf-wrap{padding-top:clamp(44px,6cqw,88px); padding-bottom:clamp(48px,6cqw,92px)}
+.mf-hero-grid{display:grid; grid-template-columns:minmax(420px,1fr) minmax(420px,600px); gap:clamp(32px,5cqw,80px); align-items:center}
+.mf-hero .mf-eyebrow{margin-bottom:clamp(16px,2cqw,24px)}
+.mf-hero h1{margin:0 0 clamp(16px,2cqw,24px); font-size:clamp(33px,3.9cqw,56px); line-height:1.06; letter-spacing:-.028em; font-weight:600}
+.mf-hero-lead{margin:0 0 clamp(26px,3cqw,36px); max-width:520px}
+.mf-collage{position:relative; height:560px}
+.mf-collage-a{position:absolute; right:0; top:0; width:512px; height:472px; border-radius:14px; overflow:hidden; box-shadow:0 30px 66px -28px rgba(11,31,42,.46)}
+.mf-collage-b{position:absolute; left:0; bottom:0; width:286px; height:306px; border-radius:14px; overflow:hidden; border:6px solid var(--paper); box-shadow:0 24px 50px -22px rgba(11,31,42,.44)}
+.mf-collage img{width:100%; height:100%; object-fit:cover; display:block}
+.mf-collage-a img{object-position:52% 30%}
+.mf-collage-b img{object-position:50% 100%; transform:scale(1.08); transform-origin:50% 53%}
+
+@container page (min-width:1101px){
+  .mf-hero .mf-wrap{padding-top:76px; padding-bottom:44px}
+  .mf-hero-grid{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr)}
+  .mf-hero .mf-eyebrow{margin-bottom:22px}
+  .mf-hero h1{margin-bottom:22px}
+  .mf-hero-lead{margin-bottom:33px}
+  .mf-collage{height:480px}
+  .mf-collage-a{width:456px; height:420px}
+  .mf-collage-b{width:232px; height:248px}
+}
+
+
+/* point of view band */
+.mf-pov{background:#E4EDED; position:relative; overflow:hidden}
+.mf-pov-motif{position:absolute; inset:0; pointer-events:none}
+.mf-pov-rule{position:absolute; left:50%; transform:translateX(-50%); width:min(860px,86%); height:5px; border-radius:2.5px; background:rgba(31,95,91,.13)}
+.mf-pov-rule-t{top:clamp(17px,2.2cqw,30px)}
+.mf-pov-rule-b{bottom:clamp(17px,2.2cqw,30px)}
+.mf-pov-pad{position:relative; max-width:1440px; margin:0 auto; padding:clamp(44px,5.2cqw,76px) clamp(24px,5cqw,100px)}
+.mf-pov-in{max-width:780px; margin:0 auto; text-align:center; padding:clamp(6px,1cqw,14px) 0}
+.mf-pov-in h2{margin:0 0 clamp(16px,1.8cqw,24px); font-size:clamp(27px,3cqw,42px); line-height:1.1; letter-spacing:-.026em; font-weight:600; color:#0B1F2A}
+.mf-pov-hm{display:none}
+.mf-pov-p1{margin:0 auto; max-width:660px; font-size:clamp(16px,1.6cqw,19px); line-height:1.62; color:#3F535C; text-wrap:pretty}
+.mf-pov-p2{margin:clamp(14px,1.6cqw,20px) auto 0; max-width:620px; font-size:clamp(16px,1.65cqw,20px); line-height:1.55; font-weight:600; letter-spacing:-.012em; color:#0B1F2A; text-wrap:pretty}
+
+/* how it works */
+.mf-hiw-sec{background:var(--surface-tint)}
+.mf-head-block{max-width:760px; margin-bottom:clamp(32px,4cqw,52px)}
+.mf-hiw-card{border:1px solid var(--hairline); border-radius:16px; overflow:hidden; box-shadow:0 26px 60px -40px rgba(11,31,42,.28)}
+.mf-hiw-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--hairline)}
+.mf-hiw-cell{background:#fff; padding:clamp(24px,2.6cqw,34px) clamp(20px,2.2cqw,30px) clamp(28px,3cqw,38px)}
+.mf-hiw-num{display:flex; align-items:center; gap:11px; margin-bottom:clamp(18px,2.2cqw,26px)}
+.mf-num{width:28px; height:28px; border-radius:50%; border:1.5px solid var(--teal); color:var(--teal); font-size:11px; font-weight:700; letter-spacing:.04em; display:flex; align-items:center; justify-content:center; flex:none}
+.mf-rule{flex:1; height:1px; background:var(--hairline)}
+.mf-hiw-cell h3{margin:0 0 10px; min-height:2.5em; font-size:clamp(16px,1.7cqw,19px); line-height:1.25; letter-spacing:-.014em; font-weight:600}
+.mf-hiw-cell p{margin:0; font-size:clamp(14px,1.45cqw,16px); line-height:1.55; color:var(--body); text-wrap:pretty}
+.mf-hiw-step{display:none}
+.mf-step{display:grid; grid-template-columns:34px 1fr; column-gap:16px}
+.mf-step-rail{display:flex; flex-direction:column; align-items:center}
+.mf-step-num{width:34px; height:34px; border-radius:50%; border:1.5px solid var(--teal); background:var(--surface-tint); color:var(--teal); font-size:12px; font-weight:700; display:flex; align-items:center; justify-content:center; flex:none}
+.mf-step-line{width:1.5px; flex:1; min-height:14px; background:#CBD8DC}
+.mf-step-body{padding:5px 0 26px}
+.mf-step-body h3{margin:0 0 6px; font-size:18px; line-height:1.28; letter-spacing:-.014em; font-weight:600}
+.mf-step-body p{margin:0; font-size:16px; line-height:1.55; color:var(--body); text-wrap:pretty}
+
+/* sample research output */
+.mf-rae{background:var(--ink)}
+.mf-rae-head{max-width:900px; margin-bottom:clamp(24px,3cqw,38px)}
+.mf-rae .mf-eyebrow{color:#7FB8AF}
+.mf-rae h2{color:#fff; margin-bottom:12px}
+.mf-meta{display:flex; flex-wrap:wrap; gap:10px}
+.mf-chip{display:flex; align-items:center; gap:9px; min-height:38px; border:1px solid rgba(255,255,255,.22); border-radius:6px; padding:0 15px; white-space:nowrap}
+.mf-chip-k{font-size:clamp(11px,1.15cqw,12px); line-height:1.35; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#7FB8AF}
+.mf-chip-v{font-size:clamp(13px,1.35cqw,14px); line-height:1.35; font-weight:600; color:#fff}
+.mf-rae-body{max-width:1180px; margin:0 auto}
+.mf-exp{background:#DCE8E8; border-radius:16px; padding:clamp(22px,2.6cqw,34px) clamp(22px,2.8cqw,40px); margin-bottom:clamp(22px,2.6cqw,34px); box-shadow:0 30px 70px -34px rgba(0,0,0,.45)}
+.mf-exp-top{display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:clamp(12px,1.4cqw,16px)}
+.mf-exp-label{font-size:clamp(10px,1.15cqw,12px); font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--teal)}
+.mf-exp-badge{flex:none; font-size:clamp(10px,1.1cqw,11px); font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--ink); background:rgba(11,31,42,.09); border-radius:5px; padding:6px 11px}
+.mf-exp p{margin:0; font-size:clamp(21px,2.6cqw,32px); line-height:1.3; letter-spacing:-.02em; font-weight:600; text-wrap:pretty}
+.mf-rae-cols{display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(20px,2.6cqw,40px)}
+.mf-rae-col{border-top:1px solid rgba(255,255,255,.2); padding-top:clamp(14px,1.8cqw,20px)}
+.mf-rae-col-k{font-size:clamp(10px,1.15cqw,12px); font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#7FB8AF; margin-bottom:10px}
+.mf-rae-col p{margin:0; font-size:clamp(15px,1.55cqw,17px); line-height:1.5; color:#E4ECEE; text-wrap:pretty}
+
+/* from research to action */
+.mf-fra-sec{background:var(--paper)}
+.mf-fra{display:grid; grid-template-columns:minmax(300px,440px) 1fr; gap:clamp(20px,3cqw,56px); align-items:stretch}
+.mf-tabs{display:flex; flex-direction:column; gap:clamp(12px,1.4cqw,16px)}
+.mf-tab{width:100%; text-align:left; border-radius:14px; padding:clamp(22px,2.6cqw,32px) clamp(20px,2.4cqw,30px); background:#fff; border:1px solid var(--hairline); color:var(--ink); transition:background .15s ease,border-color .15s ease,color .15s ease}
+.mf-tab:hover{border-color:#B6C4CB}
+.mf-tab-row{display:flex; align-items:center; gap:12px}
+.mf-tab-dot{width:8px; height:8px; border-radius:50%; background:#9FB1B8; flex:none; transition:background .15s ease}
+.mf-tab-name{font-size:clamp(18px,2cqw,23px); font-weight:600; letter-spacing:-.016em}
+.mf-tab[aria-selected="true"],
+.mf-tab.is-active{background:var(--ink); border-color:var(--ink); color:#fff}
+.mf-tab[aria-selected="true"] .mf-tab-dot,
+.mf-tab.is-active .mf-tab-dot{background:var(--teal-rev)}
+.mf-panel{background:#fff; border:1px solid var(--hairline); border-radius:16px; padding:clamp(28px,3.4cqw,52px); display:flex; flex-direction:column; justify-content:center; box-shadow:0 26px 60px -44px rgba(11,31,42,.3)}
+.mf-panel-k{font-size:clamp(10px,1.15cqw,12px); font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--teal); margin-bottom:clamp(14px,1.8cqw,20px)}
+.mf-panel p{margin:0; font-size:clamp(19px,2.3cqw,28px); line-height:1.42; letter-spacing:-.016em; max-width:640px; text-wrap:pretty}
+
+/* why we are different */
+.mf-cmp-sec{background:#E4EDED}
+.mf-cmp-sec .mf-wrap{padding-left:clamp(20px,4.5cqw,65px); padding-right:clamp(20px,4.5cqw,65px)}
+.mf-cmp-head{max-width:820px; margin-bottom:clamp(32px,4cqw,52px); padding-left:clamp(0px,.55cqw,35px)}
+.mf-cmp-head h2{margin-bottom:16px}
+.mf-cmp-wrap{max-width:1310px; margin:0 auto}
+.mf-cmp-table{border:1px solid #D3DCE1; border-radius:14px; overflow:hidden; background:#fff; box-shadow:0 22px 54px -42px rgba(11,31,42,.28)}
+.mf-cmp-grid{display:grid; grid-template-columns:17% 41.5% 41.5%}
+.mf-cmp-hcell{padding:14px clamp(14px,1.6cqw,22px); min-height:52px; display:flex; align-items:center; position:relative}
+.mf-cmp-h-point{background:var(--cmp-point)}
+.mf-cmp-h-ours{background:var(--ink)}
+.mf-cmp-h-ours span{font-size:clamp(10px,1.1cqw,12px); font-weight:700; letter-spacing:.12em; line-height:1.25; text-transform:uppercase; color:#fff; white-space:nowrap}
+.mf-cmp-h-theirs{background:var(--cmp-point); border-left:1px solid #E4EAEE}
+.mf-cmp-h-theirs span{font-size:clamp(10px,1.1cqw,12px); font-weight:700; letter-spacing:.12em; line-height:1.25; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+.mf-cmp-point{padding:22px clamp(14px,1.6cqw,22px); background:#FDFDFE; border-top:1px solid #E4EAEE; display:flex; align-items:center; font-size:clamp(15px,1.5cqw,17px); line-height:1.4; letter-spacing:-.01em; font-weight:600}
+.mf-cmp-ours{padding:22px clamp(14px,1.6cqw,22px); background:var(--cmp-ours); border-top:1px solid #D6DFE9; display:flex; align-items:center}
+.mf-cmp-ours p{margin:0; font-size:clamp(15px,1.5cqw,17px); line-height:1.45; font-weight:500; text-wrap:pretty}
+.mf-cmp-theirs{padding:22px clamp(14px,1.6cqw,22px); background:#fff; border-top:1px solid #E4EAEE; border-left:1px solid #E4EAEE; display:flex; align-items:center}
+.mf-cmp-theirs p{margin:0; font-size:clamp(15px,1.5cqw,17px); line-height:1.45; color:#4A5760; text-wrap:pretty}
+.mf-cmp-rail{display:none}
+.mf-cmp-rail-pos{position:relative}
+.mf-cmp-scroll{overflow-x:auto; border:1px solid #D3DCE1; border-radius:12px; background:#fff; scrollbar-width:none; -webkit-overflow-scrolling:touch}
+.mf-cmp-scroll::-webkit-scrollbar{display:none}
+.mf-cmp-scroll.is-dragging{cursor:grabbing; user-select:none}
+.mf-cmp-mgrid{display:grid; grid-template-columns:84px minmax(238px,1fr) minmax(238px,1fr); min-width:560px}
+.mf-cmp-msticky{position:sticky; left:0; z-index:3; padding:12px 14px; background:var(--cmp-point); border-right:1px solid #DFE6EA; border-bottom:1px solid #E4EAEE; display:flex; align-items:center}
+.mf-cmp-mh{padding:12px 14px; display:flex; align-items:center; justify-content:flex-start; text-align:left}
+.mf-cmp-mh-ours{background:var(--ink); border-bottom:1px solid var(--ink)}
+.mf-cmp-mh-ours span{font-size:11px; font-weight:700; letter-spacing:.1em; line-height:1.35; text-transform:uppercase; color:#fff; text-align:left}
+.mf-cmp-mh-theirs{background:var(--cmp-point); border-left:1px solid #E4EAEE; border-bottom:1px solid #E4EAEE}
+.mf-cmp-mh-theirs span{font-size:11px; font-weight:700; letter-spacing:.1em; line-height:1.35; text-transform:uppercase; color:var(--muted); text-align:left}
+.mf-cmp-mpoint{position:sticky; left:0; z-index:2; padding:16px 14px; background:var(--cmp-point); border-right:1px solid #DFE6EA; border-top:1px solid #E4EAEE; display:flex; align-items:flex-start; font-size:16px; line-height:1.35; letter-spacing:-.01em; font-weight:600}
+.mf-cmp-mours{padding:16px 14px; background:var(--cmp-ours); border-top:1px solid #D6DFE9; display:flex; align-items:flex-start}
+.mf-cmp-mours p{margin:0; font-size:15px; line-height:1.45; font-weight:500; text-wrap:pretty}
+.mf-cmp-mtheirs{padding:16px 14px; background:#fff; border-left:1px solid #E4EAEE; border-top:1px solid #E4EAEE; display:flex; align-items:flex-start}
+.mf-cmp-mtheirs p{margin:0; font-size:15px; line-height:1.45; color:#4A5760; text-wrap:pretty}
+.mf-cmp-fade{display:none; position:absolute; top:1px; right:1px; bottom:1px; width:28px; border-radius:0 12px 12px 0; background:linear-gradient(to right,rgba(228,237,237,0),rgba(228,237,237,.92)); pointer-events:none}
+
+/* FAQ */
+.mf-faq-sec{background:var(--surface-tint)}
+.mf-faq{display:grid; grid-template-columns:minmax(280px,380px) 1fr; gap:clamp(32px,5cqw,80px); align-items:start}
+.mf-faq-head h2{margin:0 0 14px; font-size:clamp(26px,2.8cqw,34px); line-height:1.16; letter-spacing:-.022em; font-weight:600}
+.mf-faq-head p{margin:0; font-size:clamp(15px,1.6cqw,17px); line-height:1.6; color:var(--body); text-wrap:pretty}
+.mf-faq-list{background:#fff; border:1px solid var(--hairline); border-radius:14px; overflow:hidden}
+.mf-faq-item{border-bottom:1px solid #E7ECEE}
+.mf-faq-item:last-child{border-bottom:none}
+.mf-faq-q{width:100%; min-height:56px; background:transparent; border:none; text-align:left; padding:clamp(16px,2cqw,22px) clamp(18px,2.4cqw,28px); display:flex; align-items:center; justify-content:space-between; gap:20px; font-size:clamp(16px,1.7cqw,18px); font-weight:600; color:var(--ink); letter-spacing:-.01em}
+.mf-faq-q:hover{background:#F7F9FA}
+.mf-faq-q:active{background:#EFF4F5}
+.mf-faq-sign{flex:none; width:24px; height:24px; border-radius:50%; border:1.5px solid #C6D2D6; display:flex; align-items:center; justify-content:center; color:var(--teal); font-size:15px; font-weight:600; line-height:1}
+.mf-faq-a{padding:0 clamp(18px,2.4cqw,28px) clamp(18px,2.4cqw,24px)}
+.mf-faq-a p{margin:0; font-size:clamp(15px,1.6cqw,17px); line-height:1.62; color:var(--body); max-width:640px; text-wrap:pretty}
+.mf-faq-a[hidden]{display:none}
+
+/* final CTA */
+.mf-cta-sec{background:var(--paper)}
+.mf-cta-sec .mf-wrap{padding-top:clamp(48px,6cqw,88px); padding-bottom:clamp(64px,8cqw,112px)}
+.mf-cta-card{background:var(--ink); border-radius:18px; padding:clamp(32px,5cqw,64px)}
+.mf-cta-in{display:grid; grid-template-columns:1fr auto; gap:clamp(28px,4cqw,64px); align-items:center}
+.mf-cta-in h2{margin:0 0 18px; font-size:clamp(26px,3cqw,40px); line-height:1.14; letter-spacing:-.024em; font-weight:600; color:#fff; max-width:720px; text-wrap:balance}
+.mf-cta-h-mobile{display:none; font-size:26px !important; line-height:1.2 !important}
+.mf-cta-lead{margin:0; font-size:clamp(16px,1.6cqw,19px); line-height:1.6; color:#9FB9C0; max-width:640px; text-wrap:pretty}
+.mf-cta-btn{white-space:nowrap; padding:18px 32px}
+
+/* footer */
+.mf-footer{background:var(--paper); border-top:1px solid var(--hairline)}
+.mf-footer-in{padding-top:clamp(24px,3cqw,34px); padding-bottom:clamp(24px,3cqw,34px); display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap}
+.mf-footer-copy{font-size:clamp(13px,1.4cqw,15px); line-height:1.6; color:var(--muted)}
+
+/* Request Early Access modal */
+.mf-scrim{position:fixed;inset:0;background:rgba(11,31,42,.52);z-index:200;opacity:0;transition:opacity .18s ease}
+.mf-scrim.in{opacity:1}.mf-modal-wrap{position:fixed;inset:0;z-index:210;display:flex;align-items:center;justify-content:center;padding:24px;overflow-y:auto;overscroll-behavior:contain}
+.mf-modal{position:relative;width:100%;max-width:min(468px,calc(100vw - 40px));padding:34px 36px 32px;background:#fff;border:1px solid var(--hairline);border-radius:16px;box-shadow:0 40px 90px -40px rgba(11,31,42,.5);opacity:0;transform:translateY(10px);transition:opacity .2s ease,transform .2s ease}
+.mf-modal.in{opacity:1;transform:none}.mf-modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px}.mf-modal-brand{display:flex;align-items:center;gap:10px}.mf-modal-brand span{font-size:16px;font-weight:600;letter-spacing:-.02em}.mf-x{display:flex;width:44px;height:44px;align-items:center;justify-content:center;margin:-10px -10px 0 0;border:0;border-radius:8px;background:none;color:var(--muted);font-size:19px}.mf-x:hover{background:var(--surface-tint);color:var(--ink)}
+.mf-modal h2{margin:0 0 10px;font-size:27px;line-height:1.14;letter-spacing:-.024em}.mf-modal-desc{margin:0 0 26px;font-size:15.5px;line-height:1.6;color:var(--body)}.mf-mf{margin-bottom:20px}.mf-mf label{display:block;margin-bottom:7px;font-size:14px;font-weight:600}.mf-mf input{width:100%;min-height:50px;padding:13px 15px;border:1px solid #CBD7DB;border-radius:8px;font-size:16px}.mf-mf input[aria-invalid=true]{border-color:var(--error);outline:2px solid var(--error);outline-offset:-2px}.mf-mf-err{display:flex;align-items:flex-start;gap:7px;margin-top:8px;color:var(--error);font-size:14px;font-weight:500}.mf-mf-err[hidden]{display:none}.mf-mf-ico{display:flex;width:16px;height:16px;align-items:center;justify-content:center;margin-top:2px;background:var(--error);border-radius:50%;color:#fff;font-size:11px}.mf-submit,.mf-back-modal{width:100%;min-height:52px;border-radius:8px;font-size:16px;font-weight:600}.mf-submit{border:0;background:var(--ink);color:#fff}.mf-submit:hover{background:var(--teal)}.mf-submit[disabled]{background:#7E939C}.mf-back-modal{border:1px solid #CBD7DB;background:#fff;color:var(--ink)}.mf-fail{display:flex;gap:12px;margin-bottom:20px;padding:14px 16px;background:#FBEAE7;border:1px solid #EDCFC9;border-radius:9px}.mf-fail[hidden]{display:none}.mf-ok-eyebrow{margin-bottom:13px;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}.mf-ok-body{margin:0 0 26px;color:var(--body);font-size:15.5px;line-height:1.6}.mf-ok-body strong{color:var(--ink);word-break:break-word}body.mf-locked{overflow:hidden}
+@media(max-width:560px){.mf-modal-wrap{padding:0;align-items:stretch}.mf-modal{max-width:none;min-height:100dvh;padding:22px 20px 48px;border:0;border-radius:0}.mf-submit,.mf-back-modal{position:sticky;bottom:0}}
+
+/* ===== container breakpoints ===== */
+@container page (max-width:1280px){
+  .mf-rae-cols{grid-template-columns:1fr; max-width:640px; gap:0}
+}
+@container page (max-width:1100px){
+  .mf-hero-grid{grid-template-columns:1fr; gap:clamp(32px,4cqw,44px)}
+  .mf-collage{position:static; height:auto; display:grid; grid-template-columns:1fr 40%; gap:16px; align-items:end; max-width:680px}
+  .mf-collage-a,.mf-collage-b{position:static; width:auto}
+  .mf-collage-a{height:380px}
+  .mf-collage-b{height:300px; border:none}
+  .mf-hiw-grid{grid-template-columns:1fr 1fr}
+  .mf-rae-col{padding:20px 0 22px}
+  .mf-fra{grid-template-columns:1fr}
+  .mf-cmp-table{display:none}
+  .mf-cmp-rail{display:block}
+  .mf-faq{grid-template-columns:1fr; gap:28px}
+  .mf-cta-in{grid-template-columns:1fr}
+}
+@container page (max-width:680px){
+  .mf-pov-hd{display:none}
+  .mf-pov-hm{display:block}
+  .mf-pov-pad{padding-top:36px; padding-bottom:36px}
+  .mf-pov-in{padding:0}
+  .mf-pov-p1{max-width:100%}
+  .mf-pov-p2{max-width:300px; padding-top:14px; border-top:1px solid rgba(31,95,91,.22)}
+
+  .mf-header .mf-brand{gap:9px}
+  .mf-header .mf-brand svg{width:29.7px; height:29.7px}
+  .mf-header .mf-brand .mf-brand-name{font-size:15.95px}
+  .mf-header-in{gap:14px}
+  .mf-hiw-card{display:none}
+  .mf-hiw-step{display:block}
+  .mf-tabs{flex-direction:row; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; padding-bottom:4px; scrollbar-width:none; -webkit-overflow-scrolling:touch}
+  .mf-tabs::-webkit-scrollbar{display:none}
+  .mf-tab{flex:0 0 auto; width:auto; padding:15px 15px; white-space:nowrap; scroll-snap-align:start}
+  .mf-tab-name{font-size:17px}
+  .mf-hero-grid{text-align:center}
+  .mf-hero-lead{margin-left:auto; margin-right:auto; max-width:340px}
+  .mf-hero .mf-btn{width:100%}
+  .mf-collage{grid-template-columns:1fr 132px; gap:12px; max-width:100%}
+  .mf-collage-a{height:250px}
+  .mf-collage-b{height:196px}
+  .mf-cta-in{text-align:center}
+  .mf-cta-lead{margin-left:auto; margin-right:auto}
+  .mf-cta-h-desktop{display:none}
+  .mf-cta-h-mobile{display:block}
+  .mf-cta-btn{width:100%}
+}
+@container page (max-width:582px){
+  .mf-cmp-fade{display:block}
+}
+
+/* sign-in */
+.mf-auth{min-height:100vh; background:var(--paper); display:flex; flex-direction:column}
+.mf-auth-top{padding:24px clamp(20px,5vw,40px)}
+.mf-back{display:inline-flex; align-items:center; gap:9px; font-size:14px; font-weight:600; color:var(--body); min-height:44px}
+.mf-back:hover{color:var(--ink)}
+.mf-auth-mid{flex:1; display:flex; align-items:center; justify-content:center; padding:0 20px clamp(48px,8vw,90px)}
+.mf-auth-card{width:100%; max-width:456px; background:#fff; border:1px solid var(--hairline); border-radius:14px; box-shadow:0 30px 60px -34px rgba(11,31,42,.3); padding:clamp(28px,4vw,44px)}
+.mf-auth-brand{display:inline-flex; align-items:center; gap:11px; margin-bottom:30px; align-self:flex-start}
+.mf-auth-brand svg{width:32px; height:32px}
+.mf-auth-brand .mf-brand-name{font-size:19px !important; letter-spacing:-.022em}
+.mf-auth-card h1{margin:0 0 8px; font-size:clamp(25px,3vw,28px); line-height:1.2; letter-spacing:-.022em; font-weight:600}
+.mf-auth-sub{margin:0 0 30px; font-size:16px; line-height:1.55; color:var(--muted)}
+.mf-field{margin-bottom:20px}
+.mf-field label{display:block; font-size:14px; font-weight:600; color:var(--ink); margin-bottom:8px}
+.mf-field input{width:100%; height:48px; padding:0 14px; font-size:16px; color:var(--ink); background:#fff; border:1px solid #CBD7DB; border-radius:6px}
+.mf-field input[aria-invalid="true"]{border-color:var(--error); outline:2px solid var(--error)}
+.mf-err{margin-top:8px; display:flex; align-items:flex-start; gap:7px; font-size:14px; color:var(--error); font-weight:500}
+.mf-err[hidden]{display:none}
+.mf-err-icon{flex:none; width:16px; height:16px; border-radius:50%; background:var(--error); color:#fff; font-size:11px; font-weight:700; display:flex; align-items:center; justify-content:center; margin-top:2px}
+.mf-auth-submit{width:100%; margin-top:6px}
+.mf-status{margin-top:16px; font-size:14px; color:var(--teal); font-weight:600; text-align:center}
+.mf-status[hidden]{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none !important; animation:none !important; scroll-behavior:auto !important}
+  .mf-tabs,.mf-cmp-scroll{scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<header class="mf-header">
+  <div class="mf-wrap mf-header-in">
+    <a class="mf-brand" href="/" aria-label="Message Found — home">
+      <svg class="mf-logo" width="28" height="28" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="12" y="8.4" width="29" height="3.2" rx="1.6" fill="#B6C4CB"/>
+        <rect x="7" y="14.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/>
+        <rect x="15" y="22.4" width="17" height="3.2" rx="1.6" fill="#B6C4CB"/>
+        <rect x="7" y="28.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/>
+        <rect x="10" y="36.4" width="25" height="3.2" rx="1.6" fill="#B6C4CB"/>
+      </svg>
+      <span class="mf-brand-name">Message Found</span>
+    </a>
+    <a class="mf-navlink" href="/login">Sign In</a>
+  </div>
+</header>
+
+<main>
+<section class="mf-hero">
+  <div class="mf-wrap">
+    <div class="mf-hero-grid">
+      <div>
+        <div class="mf-eyebrow">Audience research for marketers</div>
+        <h1>Speak to your<br>audience in words<br>they already use</h1>
+        <p class="mf-lead mf-hero-lead">Message Found uses AI to uncover recurring experiences, frustrations and natural language across real public conversations, helping marketers turn audience insight into clearer brand messaging.</p>
+        <button class="mf-btn mf-btn-primary" type="button" data-cta="early-access">Request Early Access</button>
+      </div>
+      <div class="mf-collage">
+        <div class="mf-collage-a"><img src="/static/message-found/hero-primary-1x.jpg" srcset="/static/message-found/hero-primary-1x.jpg 1x, /static/message-found/hero-primary-2x.jpg 2x" alt="" width="708" height="472" decoding="async"></div>
+        <div class="mf-collage-b"><img src="/static/message-found/hero-secondary-1x.jpg" srcset="/static/message-found/hero-secondary-1x.jpg 1x, /static/message-found/hero-secondary-2x.jpg 2x" alt="" width="286" height="429" decoding="async"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-pov">
+  <div class="mf-pov-motif" aria-hidden="true">
+    <div class="mf-pov-rule mf-pov-rule-t"></div>
+    <div class="mf-pov-rule mf-pov-rule-b"></div>
+  </div>
+  <div class="mf-pov-pad">
+    <div class="mf-pov-in">
+      <h2>
+        <span class="mf-pov-hd">SEO. GEO. AEO. Then what?</span>
+        <span class="mf-pov-hm">SEO. GEO. AEO.<br>Then what?</span>
+      </h2>
+      <p class="mf-pov-p1">Before losing sleep over SEO, GEO, AEO and whatever comes next, start with what your audience cares about, the problems they are trying to solve and the words they use to describe them.</p>
+      <p class="mf-pov-p2">When people recognize their own experience in your message, they begin to trust that you understand them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mf-hiw-sec">
+  <div class="mf-wrap mf-sec">
+    <div class="mf-head-block">
+      <div class="mf-eyebrow">How it works</div>
+      <h2 class="mf-h2">One click that lets you understand your audience</h2>
+    </div>
+    <div class="mf-hiw-card">
+      <div class="mf-hiw-grid">
+        <div class="mf-hiw-cell">
+          <div class="mf-hiw-num"><span class="mf-num">01</span><span class="mf-rule"></span></div>
+          <h3>Find conversations</h3>
+          <p>Analyse relevant public conversations across the internet.</p>
+        </div>
+        <div class="mf-hiw-cell">
+          <div class="mf-hiw-num"><span class="mf-num">02</span><span class="mf-rule"></span></div>
+          <h3>Identify patterns</h3>
+          <p>Find recurring experiences supported by grounded evidence.</p>
+        </div>
+        <div class="mf-hiw-cell">
+          <div class="mf-hiw-num"><span class="mf-num">03</span><span class="mf-rule"></span></div>
+          <h3>Preserve their language</h3>
+          <p>Keep the natural, verbatim words your audience actually uses.</p>
+        </div>
+        <div class="mf-hiw-cell">
+          <div class="mf-hiw-num"><span class="mf-num">04</span><span class="mf-rule"></span></div>
+          <h3>Create marketing assets</h3>
+          <p>Turn findings into Messaging Gap, Hooks and Marketing Briefs.</p>
+        </div>
+      </div>
+    </div>
+    <div class="mf-hiw-step">
+      <div class="mf-step">
+        <div class="mf-step-rail"><span class="mf-step-num">01</span><span class="mf-step-line"></span></div>
+        <div class="mf-step-body"><h3>Find conversations</h3><p>Analyse relevant public conversations across the internet.</p></div>
+      </div>
+      <div class="mf-step">
+        <div class="mf-step-rail"><span class="mf-step-num">02</span><span class="mf-step-line"></span></div>
+        <div class="mf-step-body"><h3>Identify patterns</h3><p>Find recurring experiences supported by grounded evidence.</p></div>
+      </div>
+      <div class="mf-step">
+        <div class="mf-step-rail"><span class="mf-step-num">03</span><span class="mf-step-line"></span></div>
+        <div class="mf-step-body"><h3>Preserve their language</h3><p>Keep the natural, verbatim words your audience actually uses.</p></div>
+      </div>
+      <div class="mf-step">
+        <div class="mf-step-rail"><span class="mf-step-num">04</span></div>
+        <div class="mf-step-body"><h3>Create marketing assets</h3><p>Turn findings into Messaging Gap, Hooks and Marketing Briefs.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-rae">
+  <div class="mf-wrap" style="padding-top:clamp(44px,5.4cqw,80px); padding-bottom:clamp(44px,5.4cqw,80px)">
+    <div class="mf-rae-head">
+      <div class="mf-eyebrow" style="margin-bottom:14px">Sample research output</div>
+      <h2 class="mf-h2">What people repeatedly experience</h2>
+      <div class="mf-meta">
+        <div class="mf-chip"><span class="mf-chip-k">Topic</span><span class="mf-chip-v">Weight loss</span></div>
+        <div class="mf-chip"><span class="mf-chip-k">Region</span><span class="mf-chip-v">India</span></div>
+        <div class="mf-chip"><span class="mf-chip-k">Research depth</span><span class="mf-chip-v">2,000 conversations</span></div>
+      </div>
+    </div>
+    <div class="mf-rae-body">
+      <div class="mf-exp">
+        <div class="mf-exp-top">
+          <span class="mf-exp-label">Recurring audience experience</span>
+          <span class="mf-exp-badge">1 of 10</span>
+        </div>
+        <p>I barely eat, but I am still overweight. I don’t know what I’m doing wrong</p>
+      </div>
+      <div class="mf-rae-cols">
+        <div class="mf-rae-col"><div class="mf-rae-col-k">What keeps happening</div><p>People report eating less without seeing the weight change they expect.</p></div>
+        <div class="mf-rae-col"><div class="mf-rae-col-k">Why it matters</div><p>The mismatch between effort and results creates confusion and self-blame.</p></div>
+        <div class="mf-rae-col"><div class="mf-rae-col-k">Marketing direction</div><p>Acknowledge their effort before explaining why weight loss can stall.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-fra-sec">
+  <div class="mf-wrap mf-sec">
+    <div class="mf-head-block" style="max-width:820px">
+      <div class="mf-eyebrow">From research to action</div>
+      <h2 class="mf-h2">Instantly create marketing outputs from grounded evidence when you need them</h2>
+    </div>
+    <div class="mf-fra">
+      <div class="mf-tabs" role="tablist" aria-label="Marketing outputs">
+        <button class="mf-tab" type="button" role="tab" id="tab-gap" data-tab data-name="Messaging Gap" data-desc="Compare your brand’s current messaging with how your audience already describes their problems." aria-selected="true" aria-controls="fra-panel" tabindex="0">
+          <span class="mf-tab-row"><span class="mf-tab-dot"></span><span class="mf-tab-name">Messaging Gap</span></span>
+        </button>
+        <button class="mf-tab" type="button" role="tab" id="tab-hooks" data-tab data-name="Hooks" data-desc="Create relatable, attention-grabbing hooks using the words your audience already uses." aria-selected="false" aria-controls="fra-panel" tabindex="-1">
+          <span class="mf-tab-row"><span class="mf-tab-dot"></span><span class="mf-tab-name">Hooks</span></span>
+        </button>
+        <button class="mf-tab" type="button" role="tab" id="tab-brief" data-tab data-name="Marketing Brief" data-desc="Turn the research into a clear brief covering the audience problem, messaging direction, proof points and recommended action." aria-selected="false" aria-controls="fra-panel" tabindex="-1">
+          <span class="mf-tab-row"><span class="mf-tab-dot"></span><span class="mf-tab-name">Marketing Brief</span></span>
+        </button>
+      </div>
+      <div class="mf-panel" role="tabpanel" id="fra-panel" aria-labelledby="tab-gap">
+        <div class="mf-panel-k" data-panel-name>Messaging Gap</div>
+        <p data-panel-desc>Compare your brand’s current messaging with how your audience already describes their problems.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-cmp-sec">
+  <div class="mf-wrap mf-sec">
+    <div class="mf-cmp-head">
+      <div class="mf-eyebrow">Why we are different</div>
+      <h2 class="mf-h2">Go beyond mentions</h2>
+      <p class="mf-lead">Understand the recurring problems behind public conversations, in your audience’s own words.</p>
+    </div>
+    <div class="mf-cmp-wrap">
+      <div class="mf-cmp-table">
+        <div class="mf-cmp-grid">
+          <div class="mf-cmp-hcell mf-cmp-h-point"><span class="mf-sr">Comparison category</span></div>
+          <div class="mf-cmp-hcell mf-cmp-h-ours"><span role="img" aria-label="Message Found" style="display:inline-flex; align-items:center; gap:9px; justify-content:flex-start;">
+              <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex:none;">
+                <rect x="12" y="8.5" width="29" height="3" rx="1.5" fill="#3E5A66"/>
+                <rect x="7" y="14.8" width="22" height="4.4" rx="2.2" fill="#4FA79C"/>
+                <rect x="15" y="22.5" width="17" height="3" rx="1.5" fill="#3E5A66"/>
+                <rect x="7" y="28.8" width="22" height="4.4" rx="2.2" fill="#4FA79C"/>
+                <rect x="10" y="36.5" width="25" height="3" rx="1.5" fill="#3E5A66"/>
+              </svg>
+              <span style="font-size:17px; font-weight:600; letter-spacing:-.02em; color:#FFFFFF; white-space:nowrap; text-transform:none;">Message Found</span>
+            </span></div>
+          <div class="mf-cmp-hcell mf-cmp-h-theirs"><span>Other Social Listening Tools</span></div>
+          <div class="mf-cmp-point"><span>What it reveals</span></div>
+          <div class="mf-cmp-ours"><p>Recurring problems in the audience’s own words</p></div>
+          <div class="mf-cmp-theirs"><p>Mentions, keywords, sentiment and trends</p></div>
+          <div class="mf-cmp-point"><span>Evidence</span></div>
+          <div class="mf-cmp-ours"><p>Prioritised patterns with verbatim quotes and sources</p></div>
+          <div class="mf-cmp-theirs"><p>Metrics, summaries and individual posts</p></div>
+          <div class="mf-cmp-point"><span>Marketing use</span></div>
+          <div class="mf-cmp-ours"><p>Guide messaging, campaigns, content and creative</p></div>
+          <div class="mf-cmp-theirs"><p>Monitor reputation, competitors and category activity</p></div>
+        </div>
+      </div>
+      <div class="mf-cmp-rail">
+        <div class="mf-cmp-rail-pos">
+          <div class="mf-cmp-scroll" data-cmp-scroll tabindex="0" role="group" aria-label="Comparison table — scroll horizontally to compare">
+            <div class="mf-cmp-mgrid">
+              <div class="mf-cmp-msticky"><span class="mf-sr">Comparison category</span></div>
+              <div class="mf-cmp-mh mf-cmp-mh-ours"><span role="img" aria-label="Message Found" style="display:inline-flex; align-items:center; gap:8px; justify-content:flex-start;">
+              <svg width="22" height="22" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="flex:none;">
+                <rect x="12" y="8.5" width="29" height="3" rx="1.5" fill="#3E5A66"/>
+                <rect x="7" y="14.8" width="22" height="4.4" rx="2.2" fill="#4FA79C"/>
+                <rect x="15" y="22.5" width="17" height="3" rx="1.5" fill="#3E5A66"/>
+                <rect x="7" y="28.8" width="22" height="4.4" rx="2.2" fill="#4FA79C"/>
+                <rect x="10" y="36.5" width="25" height="3" rx="1.5" fill="#3E5A66"/>
+              </svg>
+              <span style="font-size:15px; font-weight:600; letter-spacing:-.02em; color:#FFFFFF; white-space:nowrap; text-transform:none;">Message Found</span>
+            </span></div>
+              <div class="mf-cmp-mh mf-cmp-mh-theirs"><span>Other Social Listening Tools</span></div>
+              <div class="mf-cmp-mpoint"><span>Insight</span></div>
+              <div class="mf-cmp-mours"><p>Recurring problems in their own words</p></div>
+              <div class="mf-cmp-mtheirs"><p>Mentions, keywords and sentiment</p></div>
+              <div class="mf-cmp-mpoint"><span>Proof</span></div>
+              <div class="mf-cmp-mours"><p>Verbatim patterns linked to sources</p></div>
+              <div class="mf-cmp-mtheirs"><p>Metrics, summaries and individual posts</p></div>
+              <div class="mf-cmp-mpoint"><span>Use</span></div>
+              <div class="mf-cmp-mours"><p>Messaging, campaigns and content</p></div>
+              <div class="mf-cmp-mtheirs"><p>Reputation and competitor monitoring</p></div>
+            </div>
+          </div>
+          <div class="mf-cmp-fade" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-faq-sec">
+  <div class="mf-wrap mf-sec">
+    <div class="mf-faq">
+      <div class="mf-faq-head">
+        <div class="mf-eyebrow">FAQ</div>
+        <h2>Questions before you begin?</h2>
+        <p>What we analyse, how findings are supported and what your team receives.</p>
+      </div>
+      <div class="mf-faq-list">
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-0">
+            <span>What sources do you analyse?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-0" hidden><p>We analyse relevant public conversations across the internet. Source availability depends on the topic and market.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-1">
+            <span>What is a recurring lived experience?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-1" hidden><p>A situation, frustration or difficulty that appears repeatedly across independent conversations. It is grounded in the audience’s natural, verbatim language rather than inferred from keywords alone.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-2">
+            <span>How does Message Found use AI?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-2" hidden><p>Message Found uses AI to analyse relevant public conversations, identify recurring lived experiences and surface the language people naturally use. The findings remain grounded in the conversations analysed.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-3">
+            <span>Can I inspect the evidence behind a finding?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-3" hidden><p>Yes. Findings stay linked to the audience language and source conversations that support them.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-4">
+            <span>How is this different from social listening?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-4" hidden><p>Social listening usually tracks mentions, volume, sentiment and trends. This product identifies recurring lived experiences, preserves natural, verbatim audience language, and links findings to the evidence supporting them.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-5">
+            <span>Does the product use private customer data?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-5" hidden><p>No. The research uses public conversations. Any company context you provide remains inside your private workspace and is not reused across customers.</p></div>
+        </div>
+        <div class="mf-faq-item">
+          <button class="mf-faq-q" type="button" data-faq-q aria-expanded="false" aria-controls="faq-a-6">
+            <span>What happens when there is not enough evidence?</span>
+            <span class="mf-faq-sign" data-faq-sign aria-hidden="true">+</span>
+          </button>
+          <div class="mf-faq-a" id="faq-a-6" hidden><p>We say so clearly. Limited evidence is shown as a limitation rather than turned into a confident finding.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mf-cta-sec">
+  <div class="mf-wrap">
+    <div class="mf-cta-card">
+      <div class="mf-cta-in">
+        <div>
+          <h2 class="mf-cta-h-desktop">Stop guessing. Build marketing from what your audience actually says</h2>
+          <h2 class="mf-cta-h-mobile">Build marketing<br>from your audience’s<br>own words</h2>
+          <p class="mf-cta-lead">Discover recurring audience problems, preserve the language people use, and turn both into clearer messaging, hooks and briefs.</p>
+        </div>
+        <button class="mf-btn mf-btn-invert mf-cta-btn" type="button" data-cta="early-access">Request Early Access</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="mf-access-root" hidden>
+  <div class="mf-scrim" data-mf-scrim></div>
+  <div class="mf-modal-wrap" data-mf-wrap>
+    <section class="mf-modal" role="dialog" aria-modal="true" aria-labelledby="mf-access-title" data-mf-modal>
+      <div class="mf-modal-head">
+        <div class="mf-modal-brand">
+          <svg width="26" height="26" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="12" y="8.4" width="29" height="3.2" rx="1.6" fill="#B6C4CB"/><rect x="7" y="14.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/><rect x="15" y="22.4" width="17" height="3.2" rx="1.6" fill="#B6C4CB"/><rect x="7" y="28.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/><rect x="10" y="36.4" width="25" height="3.2" rx="1.6" fill="#B6C4CB"/></svg>
+          <span>Message Found</span>
+        </div>
+        <button class="mf-x" type="button" data-mf-close aria-label="Close">×</button>
+      </div>
+      <div data-mf-form-panel>
+        <div class="mf-eyebrow">Private beta</div>
+        <h2 id="mf-access-title">Request Early Access</h2>
+        <p class="mf-modal-desc">Tell us where to reach you. Your request will be saved for follow-up.</p>
+        <div class="mf-fail" data-mf-fail hidden role="alert"><span>We couldn’t save that request. Keep your details and try again.</span></div>
+        <form data-mf-form method="post" action="/leads" novalidate>
+          <input type="hidden" name="kind" value="WAITLIST">
+          <div class="mf-mf"><label for="mf-work-email">Work email</label><input id="mf-work-email" type="email" name="email" autocomplete="email" placeholder="you@company.com" aria-describedby="mf-email-error"><div class="mf-mf-err" id="mf-email-error" data-mf-email-error hidden><span class="mf-mf-ico" aria-hidden="true">!</span><span data-mf-error-text></span></div></div>
+          <div class="mf-mf"><label for="mf-company">Company</label><input id="mf-company" name="company" autocomplete="organization" aria-describedby="mf-company-error"><div class="mf-mf-err" id="mf-company-error" data-mf-company-error hidden><span class="mf-mf-ico" aria-hidden="true">!</span><span data-mf-error-text></span></div></div>
+          <button class="mf-submit" type="submit" data-mf-submit>Submit request</button>
+        </form>
+      </div>
+      <div data-mf-success-panel hidden>
+        <p class="mf-ok-eyebrow">Request received</p><h2>You’re on the list.</h2>
+        <p class="mf-ok-body">We saved your request for <strong data-mf-success-email></strong>. We’ll be in touch when access is available.</p>
+        <button class="mf-back-modal" type="button" data-mf-close>Back to homepage</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<footer class="mf-footer">
+  <div class="mf-wrap mf-footer-in">
+    <div class="mf-brand">
+      <svg class="mf-logo" width="24" height="24" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="12" y="8.4" width="29" height="3.2" rx="1.6" fill="#B6C4CB"/>
+        <rect x="7" y="14.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/>
+        <rect x="15" y="22.4" width="17" height="3.2" rx="1.6" fill="#B6C4CB"/>
+        <rect x="7" y="28.7" width="22" height="4.6" rx="2.3" fill="#1F5F5B"/>
+        <rect x="10" y="36.4" width="25" height="3.2" rx="1.6" fill="#B6C4CB"/>
+      </svg>
+      <span class="mf-brand-name" style="font-size:15px">Message Found</span>
+    </div>
+    <div class="mf-footer-copy">© 2026 Message Found. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  /* ---- FAQ accordion: all collapsed on load, one open at a time ---- */
+  var qs = Array.prototype.slice.call(document.querySelectorAll('[data-faq-q]'));
+  qs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      qs.forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        other.querySelector('[data-faq-sign]').textContent = '+';
+        document.getElementById(other.getAttribute('aria-controls')).hidden = true;
+      });
+      if(!open){
+        btn.setAttribute('aria-expanded','true');
+        btn.querySelector('[data-faq-sign]').textContent = '\u2212';
+        document.getElementById(btn.getAttribute('aria-controls')).hidden = false;
+      }
+    });
+  });
+
+  /* ---- Capability selector ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[data-tab]'));
+  var panelK = document.querySelector('[data-panel-name]');
+  var panelP = document.querySelector('[data-panel-desc]');
+  var panel  = document.getElementById('fra-panel');
+  function select(tab, focus){
+    tabs.forEach(function(t){
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.classList.toggle('is-active', on);
+      t.tabIndex = on ? 0 : -1;
+      paint(t, on);
+    });
+    panelK.textContent = tab.getAttribute('data-name');
+    panelP.textContent = tab.getAttribute('data-desc');
+    if(panel) panel.setAttribute('aria-labelledby', tab.id);
+    var rail = tab.parentElement;
+    if(rail && rail.scrollWidth > rail.clientWidth + 1){
+      var tr = tab.getBoundingClientRect(), rr = rail.getBoundingClientRect();
+      if(tr.left < rr.left || tr.right > rr.right){
+        // Direct assignment, not scrollTo({behavior:'smooth'}) — smooth scrolling
+        // is silently dropped on a scroll-snap container in embedded contexts.
+        rail.scrollLeft = rail.scrollLeft + (tr.left - rr.left) - 12;
+      }
+    }
+    if(focus) tab.focus();
+  }
+  // Active styling is written inline as well as via the class. Attribute-selector
+  // restyling can fail to invalidate in some embedded contexts; inline wins always.
+  function paint(t, on){
+    var dot = t.querySelector('.mf-tab-dot');
+    t.style.background = on ? '#0B1F2A' : '#FFFFFF';
+    t.style.borderColor = on ? '#0B1F2A' : '#DCE4E7';
+    t.style.color = on ? '#FFFFFF' : '#0B1F2A';
+    if (dot) dot.style.background = on ? '#4FA79C' : '#9FB1B8';
+  }
+  tabs.forEach(function(t){
+    var on = t.getAttribute('aria-selected') === 'true';
+    t.classList.toggle('is-active', on);
+    paint(t, on);
+  });
+  tabs.forEach(function(tab, i){
+    tab.addEventListener('click', function(){ select(tab); });
+    tab.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight' || e.key === 'ArrowDown') next = tabs[(i+1) % tabs.length];
+      else if(e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = tabs[(i-1+tabs.length) % tabs.length];
+      else if(e.key === 'Home') next = tabs[0];
+      else if(e.key === 'End') next = tabs[tabs.length-1];
+      if(next){ e.preventDefault(); select(next, true); }
+    });
+  });
+
+  /* ---- Comparison matrix: mouse drag to scroll (touch + trackpad are native) ---- */
+  var sc = document.querySelector('[data-cmp-scroll]');
+  if(sc){
+    var down = false, startX = 0, startLeft = 0, moved = 0;
+    sc.addEventListener('pointerdown', function(e){
+      if(e.pointerType !== 'mouse') return;
+      down = true; moved = 0; startX = e.clientX; startLeft = sc.scrollLeft;
+      sc.classList.add('is-dragging');
+    });
+    sc.addEventListener('pointermove', function(e){
+      if(!down) return;
+      var d = e.clientX - startX;
+      moved = Math.abs(d);
+      if(moved > 3) sc.setPointerCapture(e.pointerId);
+      sc.scrollLeft = startLeft - d;
+    });
+    function endDrag(e){
+      if(!down) return;
+      down = false; sc.classList.remove('is-dragging');
+      try { sc.releasePointerCapture(e.pointerId); } catch(err){}
+    }
+    sc.addEventListener('pointerup', endDrag);
+    sc.addEventListener('pointercancel', endDrag);
+    sc.addEventListener('keydown', function(e){
+      var step = 120;
+      if(e.key === 'ArrowRight'){ e.preventDefault(); sc.scrollBy({left:step, behavior: reduce.matches ? 'auto' : 'smooth'}); }
+      if(e.key === 'ArrowLeft'){ e.preventDefault(); sc.scrollBy({left:-step, behavior: reduce.matches ? 'auto' : 'smooth'}); }
+    });
+  }
+
+  /* ---- Request Early Access ---- */
+  var accessRoot = document.getElementById('mf-access-root');
+  var accessModal = accessRoot && accessRoot.querySelector('[data-mf-modal]');
+  var accessForm = accessRoot && accessRoot.querySelector('[data-mf-form]');
+  var accessOpener = null;
+  function accessError(input, box, message){
+    input.setAttribute('aria-invalid', message ? 'true' : 'false');
+    box.hidden = !message;
+    box.querySelector('[data-mf-error-text]').textContent = message || '';
+  }
+  function closeAccess(){
+    if(!accessRoot || accessRoot.hidden) return;
+    accessRoot.hidden = true; document.body.classList.remove('mf-locked');
+    if(accessOpener) accessOpener.focus();
+  }
+  function openAccess(button){
+    if(!accessRoot) return;
+    accessOpener = button; accessRoot.hidden = false; document.body.classList.add('mf-locked');
+    accessRoot.querySelector('[data-mf-form-panel]').hidden = false;
+    accessRoot.querySelector('[data-mf-success-panel]').hidden = true;
+    accessRoot.querySelector('[data-mf-fail]').hidden = true;
+    accessForm.reset();
+    window.requestAnimationFrame(function(){
+      accessRoot.querySelector('[data-mf-scrim]').classList.add('in');
+      accessModal.classList.add('in');
+      accessRoot.querySelector('#mf-work-email').focus();
+    });
+  }
+  Array.prototype.slice.call(document.querySelectorAll('[data-cta="early-access"]')).forEach(function(button){
+    button.addEventListener('click', function(){ openAccess(button); });
+  });
+  if(accessRoot){
+    accessRoot.querySelectorAll('[data-mf-close]').forEach(function(button){ button.addEventListener('click', closeAccess); });
+    accessRoot.querySelector('[data-mf-scrim]').addEventListener('click', closeAccess);
+    accessRoot.addEventListener('keydown', function(event){
+      if(event.key === 'Escape'){ event.preventDefault(); closeAccess(); return; }
+      if(event.key !== 'Tab') return;
+      var focusable = Array.prototype.slice.call(accessRoot.querySelectorAll('button:not([disabled]),input:not([disabled])')).filter(function(node){ return !node.closest('[hidden]'); });
+      if(!focusable.length) return;
+      var first = focusable[0], last = focusable[focusable.length-1];
+      if(event.shiftKey && document.activeElement === first){ event.preventDefault(); last.focus(); }
+      else if(!event.shiftKey && document.activeElement === last){ event.preventDefault(); first.focus(); }
+    });
+  }
+  if(accessForm){
+    accessForm.addEventListener('submit', function(event){
+      event.preventDefault();
+      var email = accessForm.querySelector('[name=email]');
+      var company = accessForm.querySelector('[name=company]');
+      var emailBox = accessRoot.querySelector('[data-mf-email-error]');
+      var companyBox = accessRoot.querySelector('[data-mf-company-error]');
+      var emailValue = email.value.trim(), companyValue = company.value.trim(), valid = true;
+      if(!emailValue || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(emailValue)){ accessError(email,emailBox,'Enter a valid work email address.'); valid=false; } else accessError(email,emailBox,'');
+      if(!companyValue){ accessError(company,companyBox,'Enter your company name.'); valid=false; } else accessError(company,companyBox,'');
+      if(!valid){ (email.getAttribute('aria-invalid')==='true'?email:company).focus(); return; }
+      var submit = accessRoot.querySelector('[data-mf-submit]'); submit.disabled=true; submit.textContent='Saving request…';
+      fetch('/leads',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded','Accept':'application/json'},body:new URLSearchParams(new FormData(accessForm)).toString()})
+        .then(function(response){ if(!response.ok) throw new Error('save failed'); return response.json(); })
+        .then(function(){
+          accessRoot.querySelector('[data-mf-form-panel]').hidden=true;
+          accessRoot.querySelector('[data-mf-success-panel]').hidden=false;
+          accessRoot.querySelector('[data-mf-success-email]').textContent=emailValue;
+          accessRoot.querySelector('[data-mf-success-panel] button').focus();
+        })
+        .catch(function(){ accessRoot.querySelector('[data-mf-fail]').hidden=false; })
+        .finally(function(){ submit.disabled=false; submit.textContent='Submit request'; });
+    });
+  }
+})();
+</script>
+</body>
+</html>

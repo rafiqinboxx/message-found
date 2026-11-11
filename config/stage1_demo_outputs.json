@@ -1,0 +1,127 @@
+{
+  "fixture_version": "financial-freedom-product-demo-v1",
+  "language_gap": [
+    {
+      "finding_ordinals": [1],
+      "content": {
+        "title": "Freedom is described as relief from obligations, not simply wealth",
+        "company_language": "Build wealth and accelerate your journey to financial freedom.",
+        "audience_language": "People talk about salary disappearing into EMIs before they can make a choice with it.",
+        "gap": "Category language celebrates accumulation; audience language starts with recovering room to breathe.",
+        "opportunity": "Lead with regained control over monthly decisions before introducing long-term wealth creation."
+      }
+    },
+    {
+      "finding_ordinals": [2],
+      "content": {
+        "title": "Individual planning language misses the family negotiation",
+        "company_language": "Set your goals, stay disciplined, and invest consistently.",
+        "audience_language": "Financial choices are described through parents, children, partners, and shared household expectations.",
+        "gap": "The category often frames progress as individual discipline while the audience describes collective obligations.",
+        "opportunity": "Acknowledge the family trade-off and show how a plan can protect both responsibility and personal progress."
+      }
+    },
+    {
+      "finding_ordinals": [3, 4],
+      "content": {
+        "title": "Confidence language overlooks uncertainty and peace of mind",
+        "company_language": "Invest confidently and make your money work harder.",
+        "audience_language": "People describe fear of another wrong decision and the tension between future returns and present calm.",
+        "gap": "Confidence is presented as a starting requirement rather than an outcome of clearer, safer decisions.",
+        "opportunity": "Position guidance as a way to reduce uncertainty and protect peace of mind—not merely maximize returns."
+      }
+    }
+  ],
+  "hooks": [
+    {
+      "finding_ordinals": [1],
+      "content": {
+        "headline": "Your salary arrived. Why does it still feel unavailable?",
+        "tension": "Income can rise while debt repayments continue to control the month.",
+        "use_case": "Paid social / short-form video opener"
+      }
+    },
+    {
+      "finding_ordinals": [2],
+      "content": {
+        "headline": "A financial plan that ignores your family is not your plan.",
+        "tension": "Personal goals are negotiated inside household responsibilities.",
+        "use_case": "Brand film / consideration campaign"
+      }
+    },
+    {
+      "finding_ordinals": [3],
+      "content": {
+        "headline": "The hardest part of investing may be trusting your next decision.",
+        "tension": "Past regret and competing needs make consistency emotionally difficult.",
+        "use_case": "Advisor content / nurture email"
+      }
+    },
+    {
+      "finding_ordinals": [4],
+      "content": {
+        "headline": "What if financial freedom meant getting your time back?",
+        "tension": "Higher income can conflict with autonomy, calm, and life outside work.",
+        "use_case": "Thought-leadership / podcast creative"
+      }
+    }
+  ],
+  "marketing_brief": [
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Research context",
+        "body": "Understand how people in India describe financial freedom through everyday constraints, choices, and desired control."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Audience situation",
+        "body": "People are balancing repayments, family responsibility, uncertain investment choices, and the desire for more control over work and time."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Most important tensions",
+        "body": "Income versus usable freedom; personal goals versus family obligations; future growth versus present security; career rewards versus peace of mind."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3],
+      "content": {
+        "section": "Recommended messaging direction",
+        "body": "Begin with the audience's lived constraint, then show financial planning as a practical path to greater choice—not a lecture about discipline."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Proof points",
+        "body": "Use traceable examples of repayment pressure, household negotiation, decision regret, and work-life trade-offs. Keep every claim linked to supporting conversations."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Phrases worth using",
+        "body": "Room to breathe; money you can actually choose with; protect today's peace; a plan that fits family reality; get your time back."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3],
+      "content": {
+        "section": "Assumptions to avoid",
+        "body": "Avoid implying that higher income automatically creates freedom, that discipline is the only barrier, or that family obligations are distractions from a personal goal."
+      }
+    },
+    {
+      "finding_ordinals": [1, 2, 3, 4],
+      "content": {
+        "section": "Suggested next actions",
+        "body": "Validate the strongest tensions with customers, test debt-control and family-reality creative territories, and use high-richness verbatim evidence to shape copy variants."
+      }
+    }
+  ]
+}

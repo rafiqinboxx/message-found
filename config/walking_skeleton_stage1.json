@@ -1,0 +1,117 @@
+{
+  "mode": "FROZEN_STAGE1_ONLY",
+  "fixture_identity": {
+    "company_name": "Demo Financial Services Company",
+    "sector_context": "Financial services",
+    "topic": "Financial Freedom",
+    "target_market": "India",
+    "supported_depths": [
+      100,
+      1000,
+      2000,
+      3000
+    ]
+  },
+  "allocator_label": "Stage 1 explicit fixture allocation; not a product allocation policy",
+  "supported_depth_allocations": {
+    "100": {
+      "YOUTUBE": 70,
+      "X": 30
+    },
+    "1000": {
+      "YOUTUBE": 820,
+      "X": 180
+    },
+    "2000": {
+      "YOUTUBE": 1820,
+      "X": 180
+    },
+    "3000": {
+      "YOUTUBE": 2820,
+      "X": 180
+    }
+  },
+  "source_topup_limits": {
+    "YOUTUBE": 180,
+    "X": 0
+  },
+  "youtube": {
+    "comments_path": "tests/fixtures/stage1/comments.csv",
+    "source_metadata_path": "tests/fixtures/stage1/videos.csv",
+    "phase_a_cap": 600,
+    "batch_size": 25,
+    "simulated_batch_seconds": 0.18,
+    "config_snapshot": {
+      "funnel": "validated YouTube V3 frozen replay",
+      "phase_a_comments_per_source": 15,
+      "phase_a_source_target": 40,
+      "primary_yield_threshold": 0.08,
+      "yield_observation_minimum": 20,
+      "soft_single_video_concentration": 0.25,
+      "supports_coordinator_topup": true
+    },
+    "model_snapshot": {
+      "provider": "openai",
+      "model": "gpt-5.6-sol",
+      "mode": "frozen-replay"
+    },
+    "spend_snapshot": {
+      "ceiling_usd": 0.0,
+      "actual_usd": 0.0
+    }
+  },
+  "x": {
+    "raw_posts_path": "tests/fixtures/stage1/posts.csv",
+    "classified_path": "tests/fixtures/stage1/classified.csv",
+    "max_per_conversation": 3,
+    "batch_size": 25,
+    "simulated_batch_seconds": 0.18,
+    "config_snapshot": {
+      "selector": "concept_surface_month_round_robin",
+      "controlled_search_pagination": true,
+      "bounded_context": true,
+      "profile_lookups": false,
+      "market_gate": "text_or_retained_context",
+      "incident_dedup": true,
+      "supports_coordinator_topup": false
+    },
+    "model_snapshot": {
+      "provider": "openai",
+      "model": "gpt-5.6-sol",
+      "profile_id": "approved_x_sol_profile_pending_stage2_live_validation",
+      "parameters": {
+        "reasoning_effort": "medium"
+      },
+      "mode": "mock-or-frozen-stage1"
+    },
+    "spend_snapshot": {
+      "ceiling_usd": 0.0,
+      "actual_usd": 0.0
+    }
+  },
+  "synthesis": {
+    "provider": "fixture",
+    "model": "gpt-5.6-sol",
+    "profile_id": "stage1_mock_of_approved_sol_findings_profile",
+    "spend_ceiling_usd": 0.0
+  },
+  "demo_preview": {
+    "enabled": false,
+    "outputs_fixture_path": "config/stage1_demo_outputs.json",
+    "approved_demo_fixture_path": "config/message_found_approved_demo.json",
+    "approved_demo_email": "qa@message-found.local",
+    "approved_demo_stage_durations_seconds": {
+      "1": 3.5,
+      "2": 3.5,
+      "3": 11.0,
+      "4": 6.5,
+      "5": 6.0,
+      "6": 5.5
+    }
+  },
+  "governance": {
+    "per_user_active_run_limit": 1,
+    "global_active_run_limit": 2,
+    "per_run_cost_ceiling_usd": 0.0
+  }
+}

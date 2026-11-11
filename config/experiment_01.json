@@ -1,0 +1,27 @@
+{
+  "experiment_id": "handoff-01-weight-loss-india-en-youtube",
+  "brief": {
+    "brand": "Amura Health",
+    "topic": "Weight loss / obesity",
+    "objective": "Understand how people naturally describe their lived experience of struggling to lose weight",
+    "geography": "India",
+    "language": "English",
+    "source": "YouTube"
+  },
+  "planning": {
+    "type": "static_file",
+    "search_angles_file": "search_angles_weight_loss.json",
+    "target_search_families": 18
+  },
+  "youtube": {
+    "region_code": "IN",
+    "relevance_language": "en",
+    "order": "relevance",
+    "max_results_per_query": 50,
+    "max_retries": 3
+  },
+  "review": {
+    "sample_size": 60,
+    "random_seed": 20260813
+  }
+}

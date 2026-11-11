@@ -1,0 +1,77 @@
+{
+  "mode": "X_SOL_DIAGNOSTIC",
+  "live_execution_enabled": false,
+  "authorization": "DISABLED",
+  "provider": "openai",
+  "model": "gpt-5.6-sol",
+  "profile": {
+    "profile_id": "sol_release_medium",
+    "parameters": {
+      "reasoning_effort": "medium",
+      "text_verbosity": "low"
+    }
+  },
+  "maximum_retries": 0,
+  "fallback": false,
+  "endpoints": {
+    "openai": "https://api.openai.com/v1/responses",
+    "x_search": "https://api.x.com/2/tweets/search/all",
+    "x_lookup": "https://api.x.com/2/tweets"
+  },
+  "credential_names": {
+    "openai": "OPENAI_API_KEY",
+    "x": "X_BEARER_TOKEN"
+  },
+  "pricing": {
+    "basis": "PM_VERIFIED_2026-09-07_X_POST_READ_OPENAI_STANDARD_SHORT_CONTEXT",
+    "current_quote_verified": true,
+    "verified_at_utc": "2026-09-07T07:25:56Z",
+    "input_microusd_per_token": 4,
+    "cached_input_microusd_per_token": 0.4,
+    "cache_write_microusd_per_token": 5,
+    "output_microusd_per_token": 20,
+    "reasoning_billed_as": "output_tokens",
+    "x_post_microusd": 5000
+  },
+  "limits": {
+    "microusd": 2000000,
+    "input_tokens": 40000,
+    "output_tokens": 24000,
+    "posts": 50,
+    "users": 0,
+    "quota": 1,
+    "requests": {
+      "SOL": 2,
+      "X": 5
+    },
+    "duration_seconds": 900,
+    "request_timeout": 30,
+    "sol_request_timeout": 300,
+    "max_output_tokens": 12000,
+    "max_input_tokens": 20000
+  },
+  "research": {
+    "company_name": "Demo Financial Services Company",
+    "sector_context": "Financial services",
+    "topic": "Financial Freedom",
+    "target_market": "India",
+    "concept": {
+      "concept_id": "FF03_DEBT_EMI",
+      "label": "Debt and EMI pressure",
+      "base_query": "(debt OR loan OR EMI OR repayment) (India OR Indian OR rupee OR lakh OR crore)"
+    }
+  },
+  "x": {
+    "page_size": 10,
+    "pages": {
+      "TOPICAL_ANCHOR": 1,
+      "DIRECT_REPLY_SUPPLEMENT": 1,
+      "QUOTE_CONTRIBUTION": 1,
+      "ANCHOR_CONVERSATION_EXPANSION": 1
+    },
+    "anchors_per_concept": 3,
+    "max_context_reads": 10,
+    "max_per_conversation": 3,
+    "batch_size": 25
+  }
+}
